@@ -290,14 +290,14 @@ Much of the current prompting page still says "Gemini 3" and has no section for 
   - After: `Write a short email telling our client that delivery moves from 5 to 12 March. Do not blame the supplier.` then `Make the opening warmer.`
 - **Evidence:** [GEM-45], [GEM-41], T1, High
 
-### 24. Workspace: point to your own files, and save repeated setups as Gems
-- **Practice:** Type `@` and a file name to use a Drive document. For a repeated role, create a Gem with instructions and reference documents.
+### 24. Workspace: point to your own files, and save repeated setups as skills
+- **Practice:** Type `@` and a file name to use a Drive document. For a repeated role or task, create a skill under Customize > Skills. Personal accounts lost Gems on 2026-12-17; business accounts keep them until March 2027 and education until June 2027 [GEM-61].
 - **Applies to:** Gemini in Google Workspace and the Gemini app
 - **Why it works:** The answer rests on your material instead of general knowledge (inference).
 - **Example:**
   - Before: `Summarize our Q3 results.`
   - After: `Summarize @Q3 Results in five bullets for the board. Quote each figure as written in the file.`
-- **Evidence:** [GEM-45], T1, High
+- **Evidence:** [GEM-45], [GEM-61], [GEM-62], T1, High
 
 ### 25. Start embedding inputs with the task
 - **Practice:** Write the task before each query and give documents a fixed `title: ... | text: ...` layout. Use the same layout for indexing and searching.

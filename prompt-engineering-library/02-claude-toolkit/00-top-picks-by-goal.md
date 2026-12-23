@@ -4,7 +4,7 @@ Last verified: 2026-12-23
 
 Best one to three choices for each goal, taken from the scored entries. Scores use the same five criteria everywhere; the scale is in each category file. Total selected: 32.
 
-**If you install only three things** (editorial judgement): `skill-creator` to test what helps, `claude-md-management` to keep context small, and one connector for the place your files live. Add others only when a task needs them.
+**If you install only three things** (editorial judgement): `skill-creator` to test what helps, `claude-md-management` to keep context small, and one connector for the place your files live. Add others only when a task needs them: [skills and connectors by task](skills-and-connectors-by-task.md) lists what fits everyday work.
 
 ## Output quality
 

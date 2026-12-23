@@ -14,7 +14,8 @@ way.
 
 This pack turns Claude (an AI assistant) into a prompt editor. You give it your
 rough prompt and say which AI it is for. It gives you back a better prompt,
-ready to copy and paste into that AI.
+ready to copy and paste into that AI. When an add-on would clearly help with your
+task, such as a link to your email, it also tells you which one and how to use it.
 
 There are two ways to use it. Choose one:
 
@@ -35,7 +36,7 @@ WHAT IS IN THE PACK
   for user           This README and the illustrated guide. Read these.
                      Do NOT upload them to Claude.
 
-  upload to Claude   68 instruction files written for the AI, for way A.
+  upload to Claude   69 instruction files written for the AI, for way A.
                      You do not need to read or change them.
 
   Claude skill       One file, prompt-optimizer.zip, for way B.
@@ -71,7 +72,7 @@ STEP 3. Upload the files
   a. On the project page, find the files area on the right side.
   b. Click the "+" button and choose to upload from your computer.
   c. Open the folder "upload to Claude".
-  d. Click one file, then press Ctrl + A to select all 68 (Mac: Command + A).
+  d. Click one file, then press Ctrl + A to select all 69 (Mac: Command + A).
   e. Click "Open" and wait until every file has finished loading.
 
 STEP 4. Add the instructions
@@ -112,8 +113,10 @@ PART 2: USE THE PROJECT (every time)
       - Optimized prompt   the new text
       - Settings           what to select in the other AI, if anything
       - What changed       the reasons, in short
+      - Helpful tools      an add-on that would help with this task, if there is one
       - Fill in            blanks such as [deadline] that only you can complete
-     It leaves out the parts that are not needed.
+     It leaves out the parts that are not needed. Most prompts need no add-on.
+     A suggested add-on is optional unless the answer says otherwise.
 
   4. Copy the optimized prompt, complete any blanks, and paste it into the AI
      you named.
@@ -122,6 +125,7 @@ PART 2: USE THE PROJECT (every time)
       "Make it shorter."
       "The reader is a customer, not a colleague."
       "I tried it and the answer was too formal. Fix the prompt."
+      "Is there a skill or connector that would help with this?"
 
 
 PART 3: INSTALL AND USE THE SKILL (way B)
@@ -242,8 +246,8 @@ IF SOMETHING GOES WRONG
       under the gear icon: Project settings > General > Project instructions.
 
   The upload fails, or Claude says there is no room
-      Upload in smaller groups. If space is the problem, upload only the three
-      files that start with 00, 01 and 02, plus the files whose names begin with
+      Upload in smaller groups. If space is the problem, upload only the four
+      files that start with 00, 01, 02 and 03, plus the files whose names begin with
       the AI you use, such as "gpt" for ChatGPT.
 
   Claude refuses files that end in .md
@@ -262,6 +266,13 @@ IF SOMETHING GOES WRONG
       Choose the .zip itself, not an unzipped folder. In a company account, an
       administrator may have switched skills off. The project (way A) also works.
 
+  I cannot find a tool that was suggested
+      Search for its name in the directory of the AI you use. In Claude, open
+      https://claude.ai/customize/connectors. Tools change, and some depend on
+      your plan or need an administrator. You can always skip it: the prompt
+      also works if you paste or attach the information yourself, unless the
+      answer says that the tool is required.
+
   The new prompt contains something wrong
       Tell Claude what is wrong. Always read the prompt before you use it.
 
@@ -271,6 +282,8 @@ GOOD TO KNOW
   - Privacy: whatever you type is sent to Claude, and then to the AI where you
     paste the result. Replace passwords, client names and other private details
     with words like [client name].
+  - A connector lets an AI read, and sometimes change, what is in that account.
+    Connect only services you trust, and read each request before you approve it.
   - An improved prompt gives better answers, not perfect ones. Check important
     facts yourself.
   - The advice in this pack dates from December 2026 and becomes outdated. See
@@ -284,6 +297,8 @@ WORDS YOU MAY MEET
   Prompt     The message you give to an AI.
   Project    A space in Claude with its own files and instructions.
   Skill      An add-on that teaches Claude one job, such as improving prompts.
+  Connector  A link between an AI and another service, such as your email or
+             calendar. Some AIs call it an app or a plugin.
   GitHub     A website where people share files and new versions of them.
   Effort or  How long the AI thinks before it answers. Higher is slower and
   thinking   suits harder questions.
