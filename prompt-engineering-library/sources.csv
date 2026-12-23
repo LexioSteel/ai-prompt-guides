@@ -1,0 +1,577 @@
+id,title,publisher,tier,url,published,accessed
+ANT-01,Models overview,Anthropic,T1,https://platform.claude.com/docs/en/models/overview,undated,2026-12-22
+ANT-02,Model deprecations,Anthropic,T1,https://platform.claude.com/docs/en/about-claude/model-deprecations,undated,2026-12-22
+ANT-03,Choosing the right model,Anthropic,T1,https://platform.claude.com/docs/en/about-claude/models/choosing-a-model,undated,2026-12-22
+ANT-04,Prompting best practices,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices,undated,2026-12-22
+ANT-05,Prompt engineering overview,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview,undated,2026-12-22
+ANT-06,Prompting Claude Fable 5.2,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2,undated,2026-12-22
+ANT-07,Prompting Claude Fable 5.1,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1,undated,2026-12-22
+ANT-08,Prompting Claude Fable 5,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5,undated,2026-12-22
+ANT-09,Prompting Claude Opus 5.6,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6,undated,2026-12-22
+ANT-10,Prompting Claude Opus 5.5,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5,undated,2026-12-22
+ANT-11,Prompting Claude Opus 5,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5,undated,2026-12-22
+ANT-12,Prompting Claude Opus 4.8,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-4-8,undated,2026-12-22
+ANT-13,Prompting Claude Sonnet 5.6,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6,undated,2026-12-22
+ANT-14,Prompting Claude Sonnet 5.5,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5,undated,2026-12-22
+ANT-15,Prompting Claude Sonnet 5,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5,undated,2026-12-22
+ANT-16,Prompting Claude Haiku 5.5,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5,undated,2026-12-22
+ANT-17,Claude Fable 5.2 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/fable-5-2/overview,undated,2026-12-22
+ANT-18,Claude Fable 5.1 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/fable-5-1/overview,undated,2026-12-22
+ANT-19,Claude Fable 5 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/fable-5/overview,undated,2026-12-22
+ANT-20,Claude Opus 5.6 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/opus-5-6/overview,undated,2026-12-22
+ANT-21,Claude Opus 5.5 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/opus-5-5/overview,undated,2026-12-22
+ANT-22,Claude Opus 5 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/opus-5/overview,undated,2026-12-22
+ANT-23,Claude Opus 4.8 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/opus-4-8/overview,undated,2026-12-22
+ANT-24,Claude Sonnet 5.6 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/sonnet-5-6/overview,undated,2026-12-22
+ANT-25,Claude Sonnet 5.5 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/sonnet-5-5/overview,undated,2026-12-22
+ANT-26,Claude Sonnet 5 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/sonnet-5/overview,undated,2026-12-22
+ANT-27,Claude Haiku 5.5 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/haiku-5-5/overview,undated,2026-12-22
+ANT-28,Claude Haiku 4.5 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/haiku-4-5/overview,undated,2026-12-22
+ANT-29,Claude Opus 4.7 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/opus-4-7/overview,undated,2026-12-22
+ANT-30,Claude Opus 4.6 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/opus-4-6/overview,undated,2026-12-22
+ANT-31,Claude Opus 4.5 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/opus-4-5/overview,undated,2026-12-22
+ANT-32,Claude Sonnet 4.6 model page,Anthropic,T1,https://platform.claude.com/docs/en/models/sonnet-4-6/overview,undated,2026-12-22
+ANT-33,What's new in Claude Fable 5.2,Anthropic,T1,https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2,undated,2026-12-22
+ANT-34,What's new in Claude Opus 5.6,Anthropic,T1,https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6,undated,2026-12-22
+ANT-35,What's new in Claude Sonnet 5.6,Anthropic,T1,https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6,undated,2026-12-22
+ANT-36,What's new in Claude Haiku 5.5,Anthropic,T1,https://platform.claude.com/docs/en/models/haiku-5-5/whats-new-haiku-5-5,undated,2026-12-22
+ANT-37,Claude Fable 5.2 migration guide,Anthropic,T1,https://platform.claude.com/docs/en/models/fable-5-2/migration-guide,undated,2026-12-22
+ANT-38,Claude Opus 5.6 migration guide,Anthropic,T1,https://platform.claude.com/docs/en/models/opus-5-6/migration-guide,undated,2026-12-22
+ANT-39,Claude Sonnet 5.6 migration guide,Anthropic,T1,https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide,undated,2026-12-22
+ANT-40,Claude Haiku 5.5 migration guide,Anthropic,T1,https://platform.claude.com/docs/en/models/haiku-5-5/migration-guide,undated,2026-12-22
+ANT-41,Effort,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/effort,undated,2026-12-22
+ANT-42,Per-message effort,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/effort-per-message,undated,2026-12-22
+ANT-43,Adaptive thinking,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/thinking/adaptive,undated,2026-12-22
+ANT-44,Turn off thinking,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off,undated,2026-12-22
+ANT-45,Thinking configuration reference,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration,undated,2026-12-22
+ANT-46,Progress updates,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates,undated,2026-12-22
+ANT-47,Migrate from extended thinking,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/extended-thinking/migration,undated,2026-12-22
+ANT-48,Structured outputs,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/structured-outputs,undated,2026-12-22
+ANT-49,Prompt caching,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/prompt-caching,undated,2026-12-22
+ANT-50,Context windows,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/context-windows,undated,2026-12-22
+ANT-51,Preserved thinking,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/preserved-thinking,undated,2026-12-22
+ANT-52,Mid-conversation system messages,Anthropic,T1,https://platform.claude.com/docs/en/build-with-claude/mid-conversation-system-messages,undated,2026-12-22
+ANT-53,Define tools,Anthropic,T1,https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools,undated,2026-12-22
+ANT-54,Reduce hallucinations,Anthropic,T1,https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations,undated,2026-12-22
+ANT-55,Increase output consistency,Anthropic,T1,https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/increase-consistency,undated,2026-12-22
+ANT-56,Reduce latency,Anthropic,T1,https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency,undated,2026-12-22
+ANT-57,Optimizing for cost and intelligence,Anthropic,T1,https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence,undated,2026-12-22
+ANT-58,Effective context engineering for AI agents,Anthropic,T1,https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents,2025-09-29,2026-12-22
+ANT-59,Writing effective tools for agents,Anthropic,T1,https://www.anthropic.com/engineering/writing-tools-for-agents,2025-09-11,2026-12-22
+ANT-60,Best practices for Claude Code,Anthropic,T1,https://code.claude.com/docs/en/best-practices,undated,2026-12-22
+ANT-61,How Claude remembers your project,Anthropic,T1,https://code.claude.com/docs/en/memory,undated,2026-12-22
+ANT-62,Claude Code model configuration,Anthropic,T1,https://code.claude.com/docs/en/model-config,undated,2026-12-22
+ANT-63,"Change the model, effort, and thinking settings",Anthropic,T1,https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings,undated,2026-12-22
+ANT-64,Prompting Claude's long context window,Anthropic,T1,https://www.anthropic.com/news/prompting-long-context,2023-09-23,2026-12-22
+ANT-65,How large is the context window on paid Claude plans?,Anthropic,T1,https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans,undated,2026-12-22
+ANT-66,Understanding Claude's personalization features,Anthropic,T1,https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features,undated,2026-12-22
+ANT-67,Prompt caching with Claude,Anthropic,T1,https://claude.com/resources/articles/prompt-caching,2025-08-14,2026-12-23
+ANT-68,Best practices for prompt engineering,Anthropic,T1,https://claude.com/resources/articles/best-practices-for-prompt-engineering,2025-11-10,2026-12-23
+OAI-01,Using GPT-6.3,OpenAI,T1,https://developers.openai.com/api/docs/guides/latest-model,undated,2026-12-23
+OAI-02,Prompt engineering,OpenAI,T1,https://developers.openai.com/api/docs/guides/prompt-engineering,undated,2026-12-22
+OAI-03,Models,OpenAI,T1,https://developers.openai.com/api/docs/models,undated,2026-12-22
+OAI-04,All models,OpenAI,T1,https://developers.openai.com/api/docs/models/all,undated,2026-12-22
+OAI-05,Deprecations,OpenAI,T1,https://developers.openai.com/api/docs/deprecations.md,undated,2026-12-22
+OAI-06,Using GPT-6.2,OpenAI,T1,https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.2-astra,undated,2026-12-23
+OAI-07,Using GPT-6 (GPT-6 and GPT-6.1),OpenAI,T1,https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6-astra,undated,2026-12-22
+OAI-08,Using GPT-5.5,OpenAI,T1,https://developers.openai.com/api/docs/guides/latest-model?model=gpt-5.5,undated,2026-12-23
+OAI-09,Using GPT-5.4,OpenAI,T1,https://developers.openai.com/api/docs/guides/latest-model?model=gpt-5.4,undated,2026-12-23
+OAI-10,Using GPT-5.2,OpenAI,T1,https://developers.openai.com/api/docs/guides/latest-model?model=gpt-5.2,undated,2026-12-23
+OAI-11,Using GPT-5.6,OpenAI,T1,https://developers.openai.com/api/docs/guides/latest-model?model=gpt-5.6#prompting-best-practices,undated,2026-12-22
+OAI-12,Prompt caching,OpenAI,T1,https://developers.openai.com/api/docs/guides/prompt-caching.md,undated,2026-12-22
+OAI-13,Reasoning models,OpenAI,T1,https://developers.openai.com/api/docs/guides/reasoning,undated,2026-12-23
+OAI-14,Reasoning best practices,OpenAI,T1,https://developers.openai.com/api/docs/guides/reasoning-best-practices,undated,2026-12-22
+OAI-15,Prompting Realtime models,OpenAI,T1,https://developers.openai.com/api/docs/guides/voice-prompting,undated,2026-12-22
+OAI-16,Prompting GPT-Live,OpenAI,T1,https://developers.openai.com/api/docs/guides/live-prompting,undated,2026-12-22
+OAI-17,Image prompting (GPT Image 2.6),OpenAI,T1,https://developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide,undated,2026-12-22
+OAI-18,Persistent reasoning,OpenAI,T1,https://developers.openai.com/api/docs/guides/persistent-reasoning,undated,2026-12-22
+OAI-19,Function calling,OpenAI,T1,https://developers.openai.com/api/docs/guides/function-calling,undated,2026-12-22
+OAI-20,Structured Outputs,OpenAI,T1,https://developers.openai.com/api/docs/guides/structured-outputs,undated,2026-12-22
+OAI-21,Choosing a model in ChatGPT,OpenAI,T1,https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt,undated,2026-12-22
+OAI-22,Prompt engineering best practices for ChatGPT,OpenAI,T1,https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt,undated,2026-12-22
+OAI-23,Customizing Your ChatGPT Personality,OpenAI,T1,https://help.openai.com/en/articles/11899719,undated,2026-12-22
+OAI-24,GPT-5.1 Prompting Guide,OpenAI,T1,https://developers.openai.com/cookbook/examples/gpt-5/gpt-5-1_prompting_guide,2025-11-13,2026-12-22
+OAI-25,Codex Prompting Guide,OpenAI,T1,https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide,2026-02-25,2026-12-22
+OAI-26,Using GPT-4.1,OpenAI,T1,https://developers.openai.com/api/docs/guides/latest-model/gpt-4.1.md,undated,2026-12-23
+OAI-27,GPT-4.1 Prompting Guide,OpenAI,T1,https://developers.openai.com/cookbook/examples/gpt4-1_prompting_guide,2025-04-14,2026-12-22
+OAI-28,OpenAI Harmony Response Format,OpenAI,T1,https://developers.openai.com/cookbook/articles/openai-harmony,2025-08-05,2026-12-22
+OAI-29,GPT-6.3 Astra model page,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-6.3-astra,undated,2026-12-22
+OAI-30,GPT-5.6 Sol model page,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-5.6-sol,undated,2026-12-22
+OAI-31,GPT-5.5 model page,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-5.5,undated,2026-12-22
+OAI-32,gpt-oss-120b model page,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-oss-120b,undated,2026-12-22
+OAI-33,Key guidelines for writing instructions for custom GPTs,OpenAI,T1,https://help.openai.com/en/articles/9358033-key-guidelines-for-writing-instructions-for-custom-gpts/,undated,2026-12-22
+OAI-34,Controlling the length of OpenAI model responses,OpenAI,T1,https://help.openai.com/en/articles/5072518-controlling-the-length-of-openai-model-responses,undated,2026-12-22
+OAI-35,File transcription,OpenAI,T1,https://developers.openai.com/api/docs/guides/speech-to-text,undated,2026-12-22
+OAI-36,GPT-6.2 Astra model page,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-6.2-astra,undated,2026-12-22
+OAI-37,GPT-6 Astra model page,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-6-astra,undated,2026-12-22
+OAI-38,GPT-5.2 model page,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-5.2,undated,2026-12-22
+OAI-39,GPT-5.3-Codex model page,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-5.3-codex,undated,2026-12-22
+OAI-40,Why language models hallucinate,OpenAI,T1,https://openai.com/index/why-language-models-hallucinate/,2025-09-05,2026-12-22
+OAI-41,Video understanding,OpenAI,T1,https://developers.openai.com/api/docs/guides/tools-video-understanding,undated,2026-12-22
+OAI-42,Custom instructions for ChatGPT,OpenAI,T1,https://help.openai.com/en/articles/8096356-custom-instructions-for-chatgpt,undated,2026-12-23
+OAI-43,Model page: gpt-5.6-terra,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-5.6-terra,undated,2026-12-23
+OAI-44,Model page: gpt-5.6-luna,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-5.6-luna,undated,2026-12-23
+OAI-45,Model page: gpt-5.4-mini,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-5.4-mini,undated,2026-12-23
+OAI-46,Model page: gpt-5.4-nano,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-5.4-nano,undated,2026-12-23
+OAI-47,Model page: gpt-5.1,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-5.1,undated,2026-12-23
+OAI-48,Model page: gpt-6.2-sol,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-6.2-sol,undated,2026-12-23
+OAI-49,Model page: gpt-realtime-2.1,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-realtime-2.1,undated,2026-12-23
+OAI-50,Model page: gpt-live-1.2,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-live-1.2,undated,2026-12-23
+OAI-51,Model page: gpt-oss-20b,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-oss-20b,undated,2026-12-23
+OAI-52,OpenAPI specification (official repository),OpenAI,T1,https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml,undated,2026-12-23
+GEM-02,Prompt design strategies,Google,T1,https://ai.google.dev/gemini-api/docs/prompting-strategies,2026-10-13,2026-12-22
+GEM-03,Lyria prompt guide,Google,T1,https://ai.google.dev/gemini-api/docs/lyria-prompt-guide,2026-09-17,2026-12-22
+GEM-06,Gemini 3.8 Flash model page,Google,T1,https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash,2026-10-30,2026-12-22
+GEM-08,Long decode,Google,T1,https://ai.google.dev/gemini-api/docs/long-decode,2026-10-13,2026-12-22
+GEM-09,Structured outputs,Google,T1,https://ai.google.dev/gemini-api/docs/structured-output,2026-05-18,2026-12-22
+GEM-10,Function calling,Google,T1,https://ai.google.dev/gemini-api/docs/function-calling,undated,2026-12-23
+GEM-11,Long context,Google,T1,https://ai.google.dev/gemini-api/docs/long-context,2026-10-15,2026-12-22
+GEM-13,Gemini API and AI Studio documentation index (llms.txt),Google,T1,https://aistudio.google.com/llms.txt,undated,2026-12-22
+GEM-14,Choosing a model,Google,T1,https://aistudio.google.com/docs/choosing-a-model,undated,2026-12-22
+GEM-15,Gemini deprecations,Google,T1,https://aistudio.google.com/docs/deprecations?hl=en,undated,2026-12-22
+GEM-16,What's new in Gemini Helium,Google,T1,https://aistudio.google.com/docs/whats-new-gemini-helium,undated,2026-12-23
+GEM-17,What's new in Gemini Neon,Google,T1,https://aistudio.google.com/docs/whats-new-gemini-4-neon,undated,2026-12-22
+GEM-18,What's new in Gemini Carbon,Google,T1,https://aistudio.google.com/docs/whats-new-gemini-4-carbon,undated,2026-12-22
+GEM-19,What's new in Gemini Hydrogen,Google,T1,https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen,undated,2026-12-22
+GEM-20,Gemini 4 Carbon: Developer Guide,Google,T1,https://aistudio.google.com/learn/gemini-4-carbon-developer-guide?e=0,undated,2026-12-22
+GEM-21,Developer's guide to Gemini Helium,Google,T1,https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium,undated,2026-12-23
+GEM-22,Prompt design strategies (AI Studio version),Google,T1,https://aistudio.google.com/docs/prompting-strategies,undated,2026-12-23
+GEM-23,Gemini thinking (AI Studio version),Google,T1,https://aistudio.google.com/docs/thinking,undated,2026-12-22
+GEM-24,Nano Banana 3: Developer guide,Google,T1,https://aistudio.google.com/learn/nano-banana-3-developer-guide,undated,2026-12-22
+GEM-25,Nano Banana image generation (AI Studio version),Google,T1,https://aistudio.google.com/docs/image-generation,undated,2026-12-23
+GEM-26,How to create effective image prompts with Nano Banana,Google,T1,https://deepmind.google/models/nano-banana/prompt-guide/,undated,2026-12-22
+GEM-27,Ultimate prompting guide for Nano Banana,Google,T1,https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana-2026,2026-03-06,2026-12-22
+GEM-28,How to create effective prompts with Lyria,Google,T1,https://deepmind.google/models/lyria/prompt-guide/,undated,2026-12-22
+GEM-29,Generate and edit music with Lyria,Google,T1,https://aistudio.google.com/docs/music-generation,undated,2026-12-22
+GEM-30,Full-duplex audio and video with Gemini Live Duplex 1,Google,T1,https://aistudio.google.com/docs/live-api/duplex,undated,2026-12-22
+GEM-31,Live API best practices,Google,T1,https://ai.google.dev/gemini-api/docs/live-api/best-practices,2026-09-15,2026-12-22
+GEM-32,Gemini Live 1 model page,Google,T1,https://aistudio.google.com/docs/models/gemini-live-1,2026-12,2026-12-22
+GEM-33,Text-to-speech generation (TTS),Google,T1,https://aistudio.google.com/docs/speech-generation,undated,2026-12-23
+GEM-34,How to create effective prompts with Gemini Omni,Google,T1,https://deepmind.google/models/gemini-omni/prompt-guide/,undated,2026-12-22
+GEM-35,Generate and edit videos with Gemini Omni Flash,Google,T1,https://aistudio.google.com/docs/omni,undated,2026-12-23
+GEM-36,Decisions API,Google,T1,https://aistudio.google.com/docs/decisions-api,undated,2026-12-22
+GEM-37,Gemini Deep Research agents,Google,T1,https://aistudio.google.com/docs/deep-research.md,undated,2026-12-23
+GEM-38,Genie 4 prompting guide,Google,T1,https://aistudio.google.com/docs/genie-prompting.md,undated,2026-12-22
+GEM-39,Gemini Robotics overview,Google,T1,https://ai.google.dev/gemini-api/docs/robotics-overview,2026-10-29,2026-12-23
+GEM-40,Structured outputs (AI Studio version),Google,T1,https://aistudio.google.com/docs/structured-output,undated,2026-12-22
+GEM-41,Tips to write prompts for Gemini (Google Workspace Learning Center),Google,T1,https://support.google.com/a/users/answer/14200040?hl=en,undated,2026-12-22
+GEM-42,Thinking prompting guide,Google,T1,https://docs.cloud.google.com/gemini/platform/models/capabilities/thinking/prompting-guide,undated,2026-12-23
+GEM-43,Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips,Google,T1,https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/,2026-11-05,2026-12-22
+GEM-44,Context caching,Google,T1,https://aistudio.google.com/docs/caching.md,undated,2026-12-22
+GEM-45,Google Workspace with Gemini prompt guide (PDF),Google,T1,https://services.google.com/fh/files/misc/workspace_with_gemini_prompting_guide.pdf,undated,2026-12-22
+GEM-46,What's new in Gemini 3.8 Flash,Google,T1,https://aistudio.google.com/docs/whats-new-gemini-3.8.md,undated,2026-12-23
+GEM-47,What's new in Gemini 3.6 Flash and 3.5 Flash-Lite,Google,T1,https://aistudio.google.com/docs/whats-new-gemini-3.6.md,undated,2026-12-23
+GEM-48,Model page: Gemini Transcribe 1,Google,T1,https://aistudio.google.com/docs/models/gemini-transcribe-1,undated,2026-12-23
+GEM-49,Live translate,Google,T1,https://aistudio.google.com/docs/live-api/live-translate.md,undated,2026-12-23
+GEM-50,Antigravity agent,Google,T1,https://aistudio.google.com/docs/antigravity-agent.md,undated,2026-12-23
+GEM-51,Music generation (Lyria 4),Google,T1,https://aistudio.google.com/docs/music-generation.md,undated,2026-12-23
+GEM-52,Model page: Nano Banana 3,Google,T1,https://aistudio.google.com/docs/models/gemini-nano-banana-3,undated,2026-12-23
+GEM-53,Gemini Omni 1.2 Flash (Google Cloud),Google,T1,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/omni-1-2-flash,undated,2026-12-23
+GEM-54,Developer's guide to Gemini 4 Neon (Google Cloud),Google,T1,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-4-neon,undated,2026-12-23
+GEM-55,Developer's guide to Gemini 4 Carbon (Google Cloud),Google,T1,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-4-carbon,undated,2026-12-23
+GEM-56,"Audio transcription guide (stored copy of October 2026, version 3.5)",Google,T1,https://aistudio.google.com/docs/transcribe.md,undated,2026-12-23
+PPLX-01,Prompt Guide (Agent API),Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/prompt-guide.md,undated,2026-12-23
+PPLX-02,Prompt the agent,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/building-agents/prompt-the-agent.md,undated,2026-12-22
+PPLX-03,Migrate from Sonar (served at the former Sonar prompt guide URL),Perplexity,T1,https://docs.perplexity.ai/docs/sonar/prompt-guide,undated,2026-12-22
+PPLX-04,Agent API Models,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/models.md,undated,2026-12-23
+PPLX-05,How to migrate from Sonar,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/how-to.md,undated,2026-12-22
+PPLX-06,Migrate from Sonar to the Agent API,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md,undated,2026-12-22
+PPLX-07,Effort,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/effort.md,undated,2026-12-23
+PPLX-08,Changelog,Perplexity,T1,https://docs.perplexity.ai/docs/resources/changelog.md,2026-12-22 (newest entry),2026-12-23
+PPLX-09,Prompt Caching,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/prompt-caching.md,undated,2026-12-22
+PPLX-10,Give it tools,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/building-agents/give-it-tools.md,undated,2026-12-22
+PPLX-11,Web Search tool,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/tools/web-search.md,undated,2026-12-22
+PPLX-12,Output Control,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/output-control.md,undated,2026-12-23
+PPLX-13,Define the run,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/building-agents/define-the-run.md,undated,2026-12-22
+PPLX-14,Search API Best Practices,Perplexity,T1,https://docs.perplexity.ai/docs/search/best-practices.md,undated,2026-12-22
+PPLX-15,Perplexity Search API quickstart,Perplexity,T1,https://docs.perplexity.ai/docs/search/quickstart.md,undated,2026-12-22
+PPLX-16,Custom Functions,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/tools/custom-functions.md,undated,2026-12-22
+PPLX-17,Keep context,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/building-agents/keep-context.md,undated,2026-12-22
+PPLX-18,Conversation state,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/conversation-state.md,undated,2026-12-22
+PPLX-19,Decisions,Perplexity,T1,https://docs.perplexity.ai/docs/decisions/decisions.md,undated,2026-12-23
+PPLX-20,Decisions Quickstart,Perplexity,T1,https://docs.perplexity.ai/docs/decisions/quickstart.md,undated,2026-12-22
+PPLX-21,Search Your Docs Folder with pplx-embed-v2 (official cookbook),Perplexity,T1,https://docs.perplexity.ai/docs/cookbook/examples/embeddings-docs-search/README.md,undated,2026-12-22
+PPLX-22,Embeddings Quickstart,Perplexity,T1,https://docs.perplexity.ai/docs/embeddings/quickstart.md,undated,2026-12-23
+PPLX-23,Contextualized Embeddings,Perplexity,T1,https://docs.perplexity.ai/docs/embeddings/contextualized-embeddings.md,undated,2026-12-23
+PPLX-24,Tips for getting better answers from Perplexity,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/13645819-tips-for-getting-better-answers-from-perplexity,undated,2026-12-22
+PPLX-25,Search and Computer are now one in Perplexity,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/2026121508-search-and-computer-are-now-one-in-perplexity,undated,2026-12-22
+PPLX-26,What advanced AI models are included in my subscription?,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/10354919-what-advanced-ai-models-are-included-in-my-subscription,2026-10-17 (snapshot date on page),2026-12-22
+PPLX-27,What is Deep Research?,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/10738684-what-is-research-mode,undated,2026-12-22
+PPLX-28,What are Projects?,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/10352961-what-are-projects,undated,2026-12-22
+PPLX-29,Getting the Best Answers from Comet,Perplexity,T1,https://www.perplexity.ai/comet/resources/articles/getting-the-best-answers-from-comet,undated,2026-12-22
+PPLX-30,Practical Tips for Using Perplexity,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/10352971-practical-tips-for-using-perplexity,undated,2026-12-22
+PPLX-31,Computer query best practices (Perplexity Enterprise),Perplexity,T1,https://www.perplexity.ai/enterprise/videos/computer-query-best-practices,undated,2026-12-22
+PPLX-32,Deep Research and Model Council in Computer,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/2026102603-deep-research-and-model-council-in-computer,undated,2026-12-22
+PPLX-33,Documentation index (llms.txt),Perplexity,T1,https://docs.perplexity.ai/llms.txt,undated,2026-12-22
+PPLX-35,Structure the output,Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/building-agents/shape-output.md,undated,2026-12-23
+PPLX-36,Guardian 1 Decider,Perplexity,T1,https://docs.perplexity.ai/docs/decisions/guardian.md,undated,2026-12-23
+PPLX-37,Skills (Agent API),Perplexity,T1,https://docs.perplexity.ai/docs/agent-api/skills.md,undated,2026-12-23
+NLM-01,NotebookLM is now Gemini Notebook,Google (The Keyword),T1,https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/,2026-07-16,2026-12-22
+NLM-02,NotebookLM is now Gemini Notebook,Google Workspace Updates,T1,https://workspaceupdates.googleblog.com/2026/07/notebooklm-now-gemini-notebook.html,2026-07-16,2026-12-22
+NLM-03,Use chat in Gemini Notebook,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16179559?hl=en,undated,2026-12-22
+NLM-04,Generate Audio Overviews in Gemini Notebook,Google (Gemini Notebook Help),T1,https://support.google.com/notebooklm/answer/16212820?hl=en,undated,2026-12-22
+NLM-05,Generate Video Overviews in Gemini Notebook,Google (Gemini Notebook Help),T1,https://support.google.com/notebooklm/answer/16454555?hl=en,undated,2026-12-22
+NLM-06,Generate Slide Decks in Gemini Notebook,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16757456?hl=en,undated,2026-12-22
+NLM-07,Generate an Infographic in Gemini Notebook,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16758265?hl=en,undated,2026-12-22
+NLM-08,Generate reports,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/18323649?hl=en,undated,2026-12-22
+NLM-09,Generate Flashcards or Quizzes in Gemini Notebook,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16958963?hl=en,undated,2026-12-22
+NLM-10,Use Mind Maps in Gemini Notebook,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16212283?hl=en,undated,2026-12-22
+NLM-11,Generate sites,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/18945748?hl=en,undated,2026-12-22
+NLM-12,Generate comics,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/19048732?hl=en,undated,2026-12-22
+NLM-13,Add or discover new sources for your notebook,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16215270?hl=en&co=GENIE.Platform%3DDesktop,undated,2026-12-22
+NLM-14,Learn about Gemini Notebook's plans,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16213268?hl=en,undated,2026-12-22
+NLM-15,Manage your Gemini Notebook usage limits,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/17670842?hl=en&co=GENIE.Platform%3DDesktop,undated,2026-12-22
+NLM-16,Frequently asked questions,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16269187?hl=en,undated,2026-12-22
+NLM-17,Learn about Gemini Notebook,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16164461?hl=en&co=GENIE.Platform%3DDesktop,undated,2026-12-22
+NLM-18,Gemini Notebook quality and speed improvements (Gemini 4 upgrade),Google (The Keyword),T1,https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/,2026-12-09,2026-12-22
+NLM-19,Do your best research with NotebookLM,Google (The Keyword),T1,https://blog.google/innovation-and-ai/products/notebooklm/better-research-notebooklm/,2026-06-08,2026-12-22
+NLM-20,Immersive Audio Overviews in Gemini Notebook,Google (The Keyword),T1,https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/,2026-12-16,2026-12-22
+NLM-21,Create comics with Gemini Notebook,Google (The Keyword),T1,https://blog.google/innovation-and-ai/products/gemini-notebook/comic/,2026-12-08,2026-12-22
+NLM-22,Interactive sites in Gemini Notebook,Google (The Keyword),T1,https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/,2026-11-16,2026-12-22
+NLM-23,Use Gemini Notebook with a work or school Google account,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/16337734?hl=en,undated,2026-12-22
+NLM-24,New ways to customize and interact with your content in NotebookLM,Google Workspace Updates,T1,https://workspaceupdates.googleblog.com/2026/03/new-ways-to-customize-and-interact-with-your-content-in-NotebookLM.html,2026-03-20,2026-12-22
+NLM-25,8 expert tips for getting started with NotebookLM,Google (The Keyword),T1,https://blog.google/innovation-and-ai/products/notebooklm-beginner-tips/,2024-10-18,2026-12-22
+NLM-26,New in NotebookLM: Customizing your Audio Overviews and introducing NotebookLM Business,Google (The Keyword),T1,https://blog.google/innovation-and-ai/products/notebooklm-update-october-2024/,2024-10-17,2026-12-22
+NLM-27,Video Overviews on NotebookLM get a major upgrade with Nano Banana,Google (The Keyword),T1,https://blog.google/technology/google-labs/video-overviews-nano-banana,2025-10-13,2026-12-22
+NLM-28,Organize your insights with Data Tables in NotebookLM,Google (The Keyword),T1,https://blog.google/technology/google-labs/notebooklm-data-tables/,2025-12-18,2026-12-22
+NLM-29,Use & manage connected apps,Google (Gemini Notebook Help),T1,https://support.google.com/gemininotebook/answer/18784282?hl=en,undated,2026-12-22
+NLM-30,Manage audio overview of your notebook (API),Google Cloud Documentation,T1,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-audio-overview,2026-12-16,2026-12-22
+NLM-31,Add and manage data sources in a notebook (API),Google Cloud Documentation,T1,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources,2026-12-16,2026-12-22
+NLM-32,Create and manage notebooks (API),Google Cloud Documentation,T1,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks,2026-12-16,2026-12-22
+NLM-33,8 ways to make the most out of Slide Decks in NotebookLM,Google (The Keyword),T1,https://blog.google/innovation-and-ai/models-and-research/google-labs/8-ways-to-make-the-most-out-of-slide-decks-in-notebooklm/,2025-12-16,2026-12-22
+NLM-34,"Chat in NotebookLM: A powerful, goal-focused AI research partner",Google (The Keyword),T1,https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-custom-personas-engine-upgrade/,2025-10-29,2026-12-22
+NLM-35,Gemini Notebook for business: overview,Google Cloud Documentation,T1,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview,2026-12-16,2026-12-22
+NLM-36,How to shape your slides and videos with Gemini Notebook,Google (The Keyword),T1,https://blog.google/innovation-and-ai/products/gemini-notebook/co-create-slides-videos/,2026-10-19,2026-12-22
+NLM-37,Change the output language,Google,T1,https://support.google.com/gemininotebook/answer/16261963?hl=en,undated,2026-12-23
+NLM-38,Podcast API (NotebookLM Enterprise),Google,T1,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/podcast-api,undated,2026-12-23
+MJ-01,Version,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version,undated,2026-12-23
+MJ-02,Parameter List,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List,undated,2026-12-22
+MJ-03,Version 8.2,Midjourney,T1,https://updates.midjourney.com/version-8-2/,undated,2026-12-22
+MJ-04,V8.1 is now the default model on Midjourney!,Midjourney,T1,https://updates.midjourney.com/v8-1-is-now-the-default-model/,undated,2026-12-22
+MJ-05,Prompt Basics,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics,undated,2026-12-22
+MJ-06,Legacy Features,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features,undated,2026-12-23
+MJ-07,Art of Prompting,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32835253061645-Art-of-Prompting,undated,2026-12-22
+MJ-08,Edit Model,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model,undated,2026-12-22
+MJ-09,Text Generation,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32502277092109-Text-Generation,undated,2026-12-22
+MJ-10,Video,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/37460773864589-Video,undated,2026-12-22
+MJ-11,Resolution,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/35577175650957-Resolution,undated,2026-12-22
+MJ-12,Draft mode for V8.1 and new feature previews,Midjourney,T1,https://updates.midjourney.com/draft-mode-for-v8-1-and-new-feature-previews/,undated,2026-12-22
+MJ-13,Welcome to Niji 8!,Niji Journey (Midjourney),T1,https://nijijourney.com/blog/niji-8,2026-11-24,2026-12-22
+MJ-14,Niji V7!,Midjourney,T1,https://updates.midjourney.com/niji-v7/,undated,2026-12-22
+MJ-15,Edit Model for V8,Midjourney,T1,https://updates.midjourney.com/edit-model-for-v8/,undated,2026-12-22
+MJ-16,V7 Alpha,Midjourney,T1,https://updates.midjourney.com/v7-alpha/,undated,2026-12-22
+MJ-17,Style Reference,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference,undated,2026-12-22
+MJ-18,Omni Reference,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/36285124473997-Omni-Reference,undated,2026-12-22
+MJ-19,Inspiration Images,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32040250122381-Inspiration-Images,undated,2026-12-22
+MJ-20,Personalization,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32433330574221-Personalization,undated,2026-12-22
+MJ-21,Modifying Your Creations,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/33329329805581-Modifying-Your-Creations,undated,2026-12-22
+MJ-22,Documentation (category index),Midjourney,T1,https://docs.midjourney.com/hc/en-us/categories/32013335627533-Documentation,undated,2026-12-22
+MJ-23,Midjourney Controls (section index),Midjourney,T1,https://docs.midjourney.com/hc/en-us/sections/33329522730509-Midjourney-Controls,undated,2026-12-22
+MJ-24,No,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32173351982093-No,undated,2026-12-22
+MJ-25,Stylize,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32196176868109-Stylize,undated,2026-12-22
+MJ-26,Chaos,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32099348346765-Chaos,undated,2026-12-22
+MJ-27,Weird,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32390120435085-Weird,undated,2026-12-22
+MJ-28,Raw,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32634113811853-Raw,undated,2026-12-22
+MJ-29,Seeds,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32604356340877-Seeds,undated,2026-12-22
+MJ-30,Quality,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32176522101773-Quality,undated,2026-12-22
+MJ-31,Multi-Prompts & Weights,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32658968492557-Multi-Prompts-Weights,undated,2026-12-22
+MJ-32,Tile,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32197978340109-Tile,undated,2026-12-22
+MJ-33,Permutations,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32761322355597-Permutations,undated,2026-12-22
+MJ-34,Upscalers,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32804058614669-Upscalers,undated,2026-12-22
+MJ-35,Aspect Ratio,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio,undated,2026-12-22
+MJ-36,Moodboards,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/39193335040013-Moodboards,undated,2026-12-22
+MJ-37,Creation Settings in Discord,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/32868982949517-Creation-Settings-in-Discord,undated,2026-12-22
+MJ-38,Alpha Changelog - 10/7/26,Midjourney,T1,https://updates.midjourney.com/alpha-changelog-10-7-26/,2026-10-07,2026-12-22
+MJ-39,Alpha Changelog - 9/16/26,Midjourney,T1,https://updates.midjourney.com/alpha-changelog-9-16-26/,2026-09-16,2026-12-22
+MJ-40,Midjourney is testing a 'Thinking Mode',Midjourney,T1,https://updates.midjourney.com/testing-thinking-mode/,undated,2026-12-22
+MJ-41,Style Creator,Midjourney,T1,https://docs.midjourney.com/hc/en-us/articles/41308374558221,undated,2026-12-23
+XAI-01,Models,xAI,T1,https://docs.grok.com/developers/models,undated,2026-12-22
+XAI-02,Reasoning,xAI,T1,https://docs.grok.com/developers/model-capabilities/text/reasoning,undated,2026-12-22
+XAI-03,Best practices (text),xAI,T1,https://docs.grok.com/developers/model-capabilities/text/best-practices,2026-12-16,2026-12-22
+XAI-04,Grok 4.7,xAI,T1,https://docs.grok.com/developers/grok-4-7,undated,2026-12-23
+XAI-05,Speech-to-speech prompting guide,xAI,T1,https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech/prompting-guide.md,undated,2026-12-23
+XAI-06,Prompt caching best practices,xAI,T1,https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices.md,undated,2026-12-23
+XAI-07,Image prompting guide,xAI,T1,https://docs.grok.com/developers/model-capabilities/images/prompting-guide.md,undated,2026-12-23
+MIS-01,Prompting,Mistral AI,T1,https://docs.mistral.ai/inference/prompting,undated,2026-12-22
+MIS-02,Models,Mistral AI,T1,https://docs.mistral.ai/models,undated,2026-12-22
+MIS-03,Reasoning,Mistral AI,T1,https://docs.mistral.ai/llms/inference/conversations/reasoning/llms.txt,undated,2026-12-22
+MIS-04,Mistral 5 Flash,Mistral AI,T1,https://docs.mistral.ai/models/mistral-5-flash,2026-12-17,2026-12-22
+MIS-05,Mistral 5 Nano,Mistral AI,T1,https://docs.mistral.ai/models/mistral-5-nano,2026-12-17,2026-12-22
+MIS-06,Sampling,Mistral AI,T1,https://docs.mistral.ai/inference/sampling.md,undated,2026-12-22
+MIS-07,Prompt caching,Mistral AI,T1,https://docs.mistral.ai/inference/conversations/advanced/prompt-caching,undated,2026-12-22
+MIS-08,Model card: Mistral 5 Flash,Mistral AI,T1,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview,undated,2026-12-23
+MIS-09,Model card: Mistral 5 Nano,Mistral AI,T1,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,undated,2026-12-23
+DSK-01,Models & Pricing,DeepSeek,T1,https://api-docs.deepseek.com/quick_start/pricing,undated,2026-12-22
+DSK-02,Thinking Mode,DeepSeek,T1,https://api-docs.deepseek.com/guides/thinking_mode/,undated,2026-12-22
+DSK-03,The Temperature Parameter,DeepSeek,T1,https://api-docs.deepseek.com/quick_start/parameter_settings,undated,2026-12-22
+DSK-04,JSON Output,DeepSeek,T1,https://api-docs.deepseek.com/guides/json_mode,undated,2026-12-22
+DSK-05,Chat Prefix Completion (Beta),DeepSeek,T1,https://api-docs.deepseek.com/guides/chat_prefix_completion,undated,2026-12-22
+DSK-06,Context Caching,DeepSeek,T1,https://api-docs.deepseek.com/guides/kv_cache,undated,2026-12-22
+DSK-07,Tool Calls,DeepSeek,T1,https://api-docs.deepseek.com/guides/tool_calls,undated,2026-12-22
+MET-01,Models,Meta,T1,https://dev.meta.ai/docs/models.md,undated,2026-12-22
+MET-02,Muse Wonder,Meta,T1,https://dev.meta.ai/docs/muse-wonder.md,undated,2026-12-22
+MET-03,Muse Spark,Meta,T1,https://dev.meta.ai/docs/muse-spark.md,undated,2026-12-22
+MET-04,Reasoning,Meta,T1,https://dev.meta.ai/docs/reasoning.md,undated,2026-12-22
+MET-05,Muse Spark Open: prompting,Meta,T1,https://dev.meta.ai/docs/muse-spark-open/prompting.md,undated,2026-12-22
+MET-06,Llama 4 model card and prompt format,Meta,T1,https://dev.meta.ai/llama/docs/model-cards-and-prompt-formats/llama4,undated,2026-12-22
+MET-07,Muse Spark Open: settings,Meta,T1,https://dev.meta.ai/docs/muse-spark-open/settings.md,undated,2026-12-22
+MET-08,Prompt caching,Meta,T1,https://dev.meta.ai/docs/prompt-caching.md,undated,2026-12-22
+MET-09,Structured output,Meta,T1,https://dev.meta.ai/docs/structured-output.md,undated,2026-12-22
+MET-10,Image generation skill,Meta,T1,https://dev.meta.ai/docs/skills/image-generation.md,undated,2026-12-22
+MET-11,Muse Ember,Meta,T1,https://dev.meta.ai/docs/muse-ember.md,undated,2026-12-22
+QWN-01,Models,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/models,undated,2026-12-22
+QWN-02,Deep thinking,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/deep-thinking,undated,2026-12-22
+QWN-03,Prompt engineering guide,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/prompt-engineering-guide,undated,2026-12-22
+QWN-04,Structured output,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/qwen-structured-output,undated,2026-12-22
+QWN-05,Newly released models,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/newly-released-models,undated,2026-12-22
+QWN-06,Context cache,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/context-cache,undated,2026-12-22
+QWN-07,Text-to-image prompt guide,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/text-to-image-prompt,undated,2026-12-22
+COP-01,Get started writing prompts in Copilot,Microsoft,T1,https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot,2026-09,2026-12-22
+COP-02,Get better Copilot responses with great prompting,Microsoft,T1,https://support.microsoft.com/en-us/microsoft-365-copilot/get-better-copilot-responses-with-great-prompting,2026-02,2026-12-22
+COP-03,Create effective prompts (Security Copilot),Microsoft,T1,https://learn.microsoft.com/en-us/copilot/security/prompting-tips,2026-06-02,2026-12-22
+COP-04,Use model choice in the Researcher agent,Microsoft,T1,https://support.microsoft.com/en-us/office/use-model-choice-in-the-researcher-agent,undated,2026-12-22
+COP-05,Microsoft 365 Copilot release notes,Microsoft,T1,https://learn.microsoft.com/en-us/copilot/improve/release-notes,undated,2026-12-22
+COP-06,Use Model Council with Researcher in Microsoft 365 Copilot,Microsoft,T1,https://support.microsoft.com/en-au/microsoft-365-copilot/use-model-council-with-researcher-in-microsoft-365-copilot,undated,2026-12-22
+RES-01,Lost in the Middle: How Language Models Use Long Contexts,Liu et al.; TACL,T2,https://arxiv.org/abs/2307.03172,2023-11-20,2026-12-22
+RES-02,Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design,Sclar et al.; ICLR 2024,T2,https://arxiv.org/abs/2310.11324,2024-07-01,2026-12-22
+RES-03,Flaw or Artifact? Rethinking Prompt Sensitivity in Evaluating LLMs,Hua et al.; EMNLP 2025,T2,https://arxiv.org/abs/2509.01790,2025-09-01,2026-12-22
+RES-04,To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning,Sprague et al.; ICLR 2025,T2,https://arxiv.org/abs/2409.12183,2025-05-07,2026-12-22
+RES-05,Self-Consistency Improves Chain of Thought Reasoning in Language Models,Wang et al.; ICLR 2023,T2,https://arxiv.org/abs/2203.11171,2023-03-07,2026-12-22
+RES-06,Large Language Models Cannot Self-Correct Reasoning Yet,Huang et al.; ICLR 2024,T2,https://arxiv.org/abs/2310.01798,2024-03-14,2026-12-22
+RES-07,Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?,Min et al.; EMNLP 2022,T2,https://arxiv.org/abs/2202.12837,2022-10-20,2026-12-22
+RES-08,Fantastically Ordered Prompts and Where to Find Them,Lu et al.; ACL 2022,T2,https://arxiv.org/abs/2104.08786,2022-03-03,2026-12-22
+RES-09,"When ""A Helpful Assistant"" Is Not Really Helpful: Personas in System Prompts",Zheng et al.; Findings of EMNLP 2024,T2,https://arxiv.org/abs/2311.10054,2024-10-09,2026-12-22
+RES-10,GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning,Agrawal et al.; ICLR 2026,T2,https://arxiv.org/abs/2507.19457,2026-02-14,2026-12-22
+RES-11,Large Language Models as Optimizers (OPRO),Yang et al.; ICLR 2024,T2,https://arxiv.org/abs/2309.03409,2024-04-15,2026-12-22
+RES-12,DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines (ICLR 2024),Khattab et al.,T2,https://proceedings.iclr.cc/paper_files/paper/2024/hash/f1cf02ce09757f57c3b93c0db83181e0-Abstract-Conference.html,2024,2026-12-23
+RES-13,Evolutionary Pre-Prompt Optimization for Mathematical Reasoning (EPPO),"Videau et al.; accepted, ACM TELO",T2,https://arxiv.org/abs/2412.04291,2026-02-01,2026-12-22
+RES-14,"JudgeSense: A Benchmark for Prompt Sensitivity in LLM-as-a-Judge Systems (preprint, v3)",Bellibatlu et al.,T3,https://arxiv.org/abs/2604.23478,2026-09-18,2026-12-22
+RES-15,Large Language Models are not Fair Evaluators (ACL 2024),Wang et al.,T2,https://aclanthology.org/2024.acl-long.511/,2024,2026-12-23
+RES-16,Towards Understanding the Robustness of LLM-based Evaluations under Perturbations,Chaudhary et al.; ICON 2024,T2,https://arxiv.org/abs/2412.09269,2024-12-12,2026-12-22
+RES-17,"Stop Overvaluing Multi-Agent Debate (preprint, position paper)",Zhang et al.,T3,https://arxiv.org/abs/2502.08788,2025-06-21,2026-12-22
+RES-18,Talk Isn't Always Cheap: Understanding Failure Modes in Multi-Agent Debate (workshop paper),Wynn et al.; ICML MAS Workshop 2025,T3,https://arxiv.org/abs/2509.05396,2025-10-13,2026-12-22
+RES-19,CAVEWOMAN: How Large Language Models Behave Under Linguistic Input and Output Compression (preprint),"Adeyemi, Rossi, Dernoncourt",T3,https://arxiv.org/abs/2606.24083,2026-06-23,2026-12-22
+RES-20,Benchmarking Large Language Model Uncertainty for Prompt Optimization (preprint),Guo et al.,T3,https://arxiv.org/abs/2409.10044,2024-12-25,2026-12-22
+RES-21,PromptBench: A Unified Library for Evaluation of Large Language Models,Zhu et al.; JMLR,T2,https://arxiv.org/abs/2312.07910,2024-08-20,2026-12-22
+RES-22,Prompt-R1: Collaborative Automatic Prompting Framework via End-to-end RL (preprint),Liu et al.,T3,https://arxiv.org/abs/2511.01016,2026-04-16,2026-12-22
+RES-23,When Large Language Models Fail in Healthcare: Evaluating Sensitivity to Prompt Variations (preprint),Alkaeed,T3,https://arxiv.org/abs/2606.07237,2026-06-05,2026-12-22
+RES-24,A Systematic Survey of Prompt Engineering in Large Language Models (preprint),Sahoo et al.,T3,https://arxiv.org/abs/2402.07927,2025-03-16,2026-12-22
+RES-25,The Prompt Report: A Systematic Survey of Prompt Engineering Techniques (preprint),Schulhoff et al.,T3,https://arxiv.org/abs/2406.06608,2025-02-26,2026-12-22
+RES-26,"The Evolution of NLP: How Prompt Optimization and Language Models (survey, preprint)",Saleem et al.,T3,https://arxiv.org/abs/2506.17700,2025-06-21,2026-12-22
+RES-27,Evaluating Large Language Models: A Comprehensive Survey (preprint),Guo et al.,T3,https://arxiv.org/abs/2310.19736,2023-11-25,2026-12-22
+RES-28,A Systematic Review on Prompt Engineering in LLMs for K-12 STEM Education (preprint),Chen et al.,T3,https://arxiv.org/abs/2410.11123,2024-10-14,2026-12-22
+RES-29,Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (NeurIPS 2022),Wei et al.,T2,https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html,2022-12-06,2026-12-23
+TK-01,"GitHub repository search API results (license, archived flag, last push, stars) for all candidate repositories",GitHub,Folder 2 exception,https://api.github.com/search/repositories,undated,2026-12-22
+TK-02,Manage costs effectively,Anthropic,T1,https://code.claude.com/docs/en/costs,2026-12-18 (last modified),2026-12-22
+TK-03,Extend Claude with skills,Anthropic,T1,https://code.claude.com/docs/en/skills,2026-12-21 (last modified),2026-12-22
+TK-04,Connect Claude Code to tools via MCP,Anthropic,T1,https://code.claude.com/docs/en/mcp,2026-12-22 (last modified),2026-12-22
+TK-05,Evaluate plugins with claude plugin eval,Anthropic,T1,https://code.claude.com/docs/en/plugin-evals,2026-12-21 (last modified),2026-12-22
+TK-06,Bash sandboxing,Anthropic,T1,https://code.claude.com/docs/en/sandboxing,2026-12-14 (last modified),2026-12-22
+TK-07,Claude Code GitHub Actions,Anthropic,T1,https://code.claude.com/docs/en/github-actions,2026-12-22 (last modified),2026-12-22
+TK-08,Create custom skills,Anthropic,T1,https://claude.com/docs/skills/how-to,2026-12-16 (last modified),2026-12-22
+TK-09,Connectors directory,Anthropic,T1,https://claude.com/docs/connectors/directory,undated,2026-12-22
+TK-10,Connector verification,Anthropic,T1,https://claude.com/docs/connectors/verification,2026-12-19 (last modified),2026-12-22
+TK-11,Plugin feature support across platforms,Anthropic,T1,https://claude.com/docs/plugins/platform-support,undated,2026-12-22
+TK-12,Claude Marketplace: plugins (all listing pages),Anthropic,T1,https://claude.com/marketplace/plugins,undated,2026-12-22
+TK-13,Google Drive connector,Anthropic,T1,https://claude.com/docs/connectors/google/drive,2026-12-11 (last modified),2026-12-22
+TK-14,Microsoft 365 connector,Anthropic,T1,https://claude.com/docs/connectors/microsoft/365,2026-12-19 (last modified),2026-12-22
+TK-15,GitHub integration (chat and projects),Anthropic,T1,https://claude.com/docs/connectors/github/index,undated,2026-12-22
+TK-16,"Improving skill-creator: Test, measure, and refine Agent Skills",Anthropic,T1,https://claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills,2026-03-03,2026-12-22
+TK-17,Claude Code sandboxing (engineering post),Anthropic,T1,https://www.anthropic.com/engineering/claude-code-sandboxing,2025-10-20,2026-12-22
+TK-18,Cost Optimization on the Claude API (cookbook),Anthropic,T1,https://platform.claude.com/cookbook/cost-optimization-cost-optimization,2026-08-09,2026-12-22
+TK-19,Metaprompt (cookbook),Anthropic,T1,https://platform.claude.com/cookbook/misc-metaprompt,2024-03-18,2026-12-22
+TK-20,anthropics/skills repository,Anthropic,T1,https://github.com/anthropics/skills,undated,2026-12-22
+TK-21,anthropics/skills: docx LICENSE.txt,Anthropic,T1,https://github.com/anthropics/skills/blob/main/skills/docx/LICENSE.txt,undated,2026-12-22
+TK-22,anthropics/skills: skill-creator LICENSE.txt,Anthropic,T1,https://github.com/anthropics/skills/blob/main/skills/skill-creator/LICENSE.txt,undated,2026-12-22
+TK-23,anthropics/skills: claude-api LICENSE.txt,Anthropic,T1,https://github.com/anthropics/skills/blob/main/skills/claude-api/LICENSE.txt,undated,2026-12-22
+TK-24,claude-plugins-official: claude-md-management LICENSE,Anthropic,T1,https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-md-management/LICENSE,undated,2026-12-22
+TK-25,claude-plugins-official: claude-code-setup LICENSE,Anthropic,T1,https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-code-setup/LICENSE,undated,2026-12-22
+TK-26,claude-plugins-official: code-review LICENSE,Anthropic,T1,https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-review/LICENSE,undated,2026-12-22
+TK-27,claude-plugins-official: code-review README,Anthropic,T1,https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-review/README.md,undated,2026-12-22
+TK-28,anthropics/claude-plugins-official repository,Anthropic,T1,https://github.com/anthropics/claude-plugins-official,undated,2026-12-22
+TK-29,anthropics/claude-cookbooks repository,Anthropic,T1,https://github.com/anthropics/claude-cookbooks,undated,2026-12-22
+TK-30,anthropics/knowledge-work-plugins repository,Anthropic,T1,https://github.com/anthropics/knowledge-work-plugins,undated,2026-12-22
+TK-31,anthropics/claude-code-action repository,Anthropic,T1,https://github.com/anthropics/claude-code-action,undated,2026-12-22
+TK-32,anthropics/claude-code-security-review repository,Anthropic,T1,https://github.com/anthropics/claude-code-security-review,undated,2026-12-22
+TK-33,anthropics/claude-quickstarts repository,Anthropic,T1,https://github.com/anthropics/claude-quickstarts,undated,2026-12-22
+TK-34,GHSA-8q5r-mmjf-575q / CVE-2026-47751: Claude Code Action,GitHub Advisory Database,T4,https://github.com/advisories/GHSA-8q5r-mmjf-575q,2026-05-20,2026-12-22
+TK-35,GHSA-9gqj-5w7c-vx47 / CVE-2025-66479: sandbox-runtime,GitHub Advisory Database,T4,https://github.com/advisories/GHSA-9gqj-5w7c-vx47,2025-12-04,2026-12-22
+TK-36,Claude Marketplace listing: PubMed connector,Anthropic,T1,https://claude.com/marketplace/plugins/pubmed-connector,undated,2026-12-22
+TK-37,Claude Marketplace listing: PubMed plugin,Anthropic,T1,https://claude.com/marketplace/plugins/pubmed,undated,2026-12-22
+TK-38,Claude Marketplace listing: Context7,Anthropic,T1,https://claude.com/marketplace/plugins/context7-connector,undated,2026-12-22
+TK-39,Claude Marketplace listing: Parallel Search,Anthropic,T1,https://claude.com/marketplace/plugins/parallel-search,undated,2026-12-22
+TK-40,Claude Marketplace listing: Parallel plugin,Anthropic,T1,https://claude.com/marketplace/plugins/parallel,undated,2026-12-22
+TK-41,Claude Marketplace listing: GitHub,Anthropic,T1,https://claude.com/marketplace/plugins/github,undated,2026-12-22
+TK-42,Claude Marketplace listing: Hugging Face connector,Anthropic,T1,https://claude.com/marketplace/plugins/hugging-face,undated,2026-12-22
+TK-43,Claude Marketplace listing: Hugging Face Skills,Anthropic,T1,https://claude.com/marketplace/plugins/huggingface-skills,undated,2026-12-22
+TK-44,Claude Marketplace listing: Exa connector,Anthropic,T1,https://claude.com/marketplace/plugins/exa-connector,undated,2026-12-22
+TK-45,Claude Marketplace listing: Exa plugin,Anthropic,T1,https://claude.com/marketplace/plugins/exa,undated,2026-12-22
+TK-46,Claude Marketplace listing: Notion connector,Anthropic,T1,https://claude.com/marketplace/plugins/notion-connector,undated,2026-12-22
+TK-47,Claude Marketplace listing: Notion plugin,Anthropic,T1,https://claude.com/marketplace/plugins/notion,undated,2026-12-22
+TK-48,Claude Marketplace listing: Sentry connector,Anthropic,T1,https://claude.com/marketplace/plugins/sentry-connector,undated,2026-12-22
+TK-49,Claude Marketplace listing: Sentry plugin,Anthropic,T1,https://claude.com/marketplace/plugins/sentry,undated,2026-12-22
+TK-50,Claude Marketplace listing: Slack connector,Anthropic,T1,https://claude.com/marketplace/plugins/slack-connector,undated,2026-12-22
+TK-51,Claude Marketplace listing: Slack plugin,Anthropic,T1,https://claude.com/marketplace/plugins/slack,undated,2026-12-22
+TK-52,Claude Marketplace listing: Consensus,Anthropic,T1,https://claude.com/marketplace/plugins/consensus-connector,undated,2026-12-22
+TK-53,Claude Marketplace listing: Consensus plugin,Anthropic,T1,https://claude.com/marketplace/plugins/consensus,undated,2026-12-22
+TK-54,Claude Marketplace listing: Wiley Scholar Gateway,Anthropic,T1,https://claude.com/marketplace/plugins/scholar-gateway,undated,2026-12-22
+TK-55,Claude Marketplace listing: Wiley Scholar Gateway plugin,Anthropic,T1,https://claude.com/marketplace/plugins/wiley-scholar-gateway,undated,2026-12-22
+TK-56,Claude Marketplace listing: Scite,Anthropic,T1,https://claude.com/marketplace/plugins/scite,undated,2026-12-22
+TK-57,Claude Marketplace listing: Linear,Anthropic,T1,https://claude.com/marketplace/plugins/linear-connector,undated,2026-12-22
+TK-58,Claude Marketplace listing: Atlassian,Anthropic,T1,https://claude.com/marketplace/plugins/atlassian-connector,undated,2026-12-22
+TK-59,Claude Marketplace listing: Superpowers,Anthropic,T1,https://claude.com/marketplace/plugins/superpowers,undated,2026-12-22
+TK-60,Claude Marketplace listing: Skill Creator,Anthropic,T1,https://claude.com/marketplace/plugins/skill-creator,undated,2026-12-22
+TK-61,Claude Marketplace listing: CLAUDE.md Management,Anthropic,T1,https://claude.com/marketplace/plugins/claude-md-management,undated,2026-12-22
+TK-62,Claude Marketplace listing: Claude Code Setup,Anthropic,T1,https://claude.com/marketplace/plugins/claude-code-setup,undated,2026-12-22
+TK-63,Claude Marketplace listing: Code Review,Anthropic,T1,https://claude.com/marketplace/plugins/code-review,undated,2026-12-22
+TK-64,Claude Marketplace listing: Hookify,Anthropic,T1,https://claude.com/marketplace/plugins/hookify,undated,2026-12-22
+TK-65,Claude Marketplace listing: Langfuse Observability,Anthropic,T1,https://claude.com/marketplace/plugins/langfuse-observability,undated,2026-12-22
+TK-66,Claude Marketplace listing: Serena,Anthropic,T1,https://claude.com/marketplace/plugins/serena,undated,2026-12-22
+TK-67,Claude Marketplace listing: Playwright,Anthropic,T1,https://claude.com/marketplace/plugins/playwright,undated,2026-12-22
+TK-68,Claude Marketplace listing: Matt Pocock's Skills,Anthropic,T1,https://claude.com/marketplace/plugins/mattpocock-skills,undated,2026-12-22
+TK-69,Claude Marketplace listing: Remember,Anthropic,T1,https://claude.com/marketplace/plugins/remember,undated,2026-12-22
+TK-70,Claude Marketplace listing: MLflow Skills,Anthropic,T1,https://claude.com/marketplace/plugins/mlflow,undated,2026-12-22
+TK-71,Claude Marketplace listing: Semgrep Guardian,Anthropic,T1,https://claude.com/marketplace/plugins/semgrep-guardian,undated,2026-12-22
+TK-72,Claude Marketplace listing: Tavily,Anthropic,T1,https://claude.com/marketplace/plugins/tavily,undated,2026-12-22
+TK-73,Claude Marketplace listing: Claude Security,Anthropic,T1,https://claude.com/marketplace/plugins/claude-security,undated,2026-12-22
+TK-74,Claude Marketplace listing: Firecrawl,Anthropic,T1,https://claude.com/marketplace/plugins/firecrawl-connector,undated,2026-12-22
+TK-75,Claude Marketplace listing: Security Guidance,Anthropic,T1,https://claude.com/marketplace/plugins/security-guidance,undated,2026-12-22
+TK-76,@upstash/context7-mcp package,Upstash,Folder 2 exception,https://registry.npmjs.org/@upstash/context7-mcp,2026-12-22,2026-12-22
+TK-77,ContextCrush: what happened and what we changed,Context7 (Upstash),Folder 2 exception,https://context7.com/guides/contextcrush,undated,2026-12-22
+TK-78,github/github-mcp-server repository,GitHub,Folder 2 exception,https://github.com/github/github-mcp-server,undated,2026-12-22
+TK-79,github/github-mcp-server security advisories,GitHub,Folder 2 exception,https://github.com/github/github-mcp-server/security/advisories,2026-07-20 (latest entry),2026-12-22
+TK-80,getsentry/sentry-mcp repository,Sentry,Folder 2 exception,https://github.com/getsentry/sentry-mcp,undated,2026-12-22
+TK-81,exa-labs/exa-mcp-server repository,Exa,Folder 2 exception,https://github.com/exa-labs/exa-mcp-server,undated,2026-12-22
+TK-82,obra/superpowers repository,obra,Folder 2 exception,https://github.com/obra/superpowers,undated,2026-12-22
+TK-83,trailofbits/skills repository,Trail of Bits,Folder 2 exception,https://github.com/trailofbits/skills,undated,2026-12-22
+TK-84,"SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks (arXiv 2602.12670v4, preprint)",Li et al.,T3,https://arxiv.org/abs/2602.12670,2026-06-14,2026-12-22
+TK-85,"What Does Skill Lift Actually Measure? (arXiv 2611.33943v2, preprint)",Zhang and Long,T3,https://arxiv.org/abs/2611.33943,2026-12-01,2026-12-22
+TK-86,"When Skill Libraries Help Coding Agents: Lessons for Practice (arXiv 2612.26833, preprint)","Thangarajah, Chen, Hassan",T3,https://arxiv.org/html/2612.26833,2026-12-16,2026-12-22
+TK-87,"Token Reduction Is Not Cost Reduction (arXiv 2607.12161v5, preprint)",Weinberger and Hozez (PointFive),T3,https://arxiv.org/html/2607.12161v5,2026-08-12,2026-12-22
+TK-88,"An Empirical Cost Attribution of Context-Compression Gateways (arXiv 2609.22114, preprint)",Chen and Shi (Paritok),T3,https://arxiv.org/pdf/2609.22114,2026-09-22,2026-12-22
+TK-89,GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning (ICLR 2026 oral),Agrawal et al.,T2,https://arxiv.org/abs/2507.19457,2026-02-14,2026-12-22
+TK-90,rtk Claude Code Token Savings: A Skill Trial Benchmark,JetBrains,T4,https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/,2026-07 (from URL),2026-12-22
+TK-91,Speaking to AI Agents like Cavemen Saves 65% of Tokens. We Test.,JetBrains,T4,https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/,2026-07 (from URL),2026-12-22
+TK-92,dspy package,Stanford NLP / DSPy,Folder 2 exception,https://pypi.org/pypi/dspy/json,2026-12-18,2026-12-22
+TK-93,DSPy installation and provider setup,DSPy,Folder 2 exception,https://dspy.ai/current/getting-started/installation/,undated,2026-12-22
+TK-94,gepa package,gepa-ai,Folder 2 exception,https://pypi.org/pypi/gepa/json,2026-07-15,2026-12-22
+TK-95,ccusage package,ccusage,Folder 2 exception,https://registry.npmjs.org/ccusage,2026-12-20,2026-12-22
+TK-96,inspect-ai package,UK AI Security Institute,Folder 2 exception,https://pypi.org/pypi/inspect-ai/json,2026-12-16,2026-12-22
+TK-97,Inspect: model providers,UK AI Security Institute,Folder 2 exception,https://inspect.aisi.org.uk/providers.html,undated,2026-12-22
+TK-98,@anthropic-ai/sandbox-runtime package,Anthropic,T1,https://registry.npmjs.org/@anthropic-ai/sandbox-runtime,2026-12-18,2026-12-22
+TK-99,promptfoo package,promptfoo (OpenAI),Folder 2 exception,https://registry.npmjs.org/promptfoo,2026-12-13,2026-12-22
+TK-100,promptfoo: Anthropic provider,promptfoo (OpenAI),Folder 2 exception,https://www.promptfoo.dev/docs/providers/anthropic/,2026-12-21,2026-12-22
+TK-101,langfuse/langfuse repository,Langfuse,Folder 2 exception,https://github.com/langfuse/langfuse,undated,2026-12-22
+TK-102,langfuse Python package,Langfuse,Folder 2 exception,https://pypi.org/pypi/langfuse/json,2026-12-02,2026-12-22
+TK-103,Trace Claude Code with Langfuse,Langfuse,Folder 2 exception,https://langfuse.com/integrations/developer-tools/claude-code,undated,2026-12-22
+TK-104,langfuse/langfuse security advisories,Langfuse,Folder 2 exception,https://github.com/langfuse/langfuse/security/advisories,2026-04-17 (latest entry),2026-12-22
+TK-105,opik package,Comet,Folder 2 exception,https://pypi.org/pypi/opik/json,2026-12-22,2026-12-22
+TK-106,snyk-agent-scan package,Snyk,Folder 2 exception,https://pypi.org/pypi/snyk-agent-scan/json,2026-12-22,2026-12-22
+TK-107,snyk/agent-scan repository,Snyk,Folder 2 exception,https://github.com/snyk/agent-scan,undated,2026-12-22
+TK-108,deepeval package,Confident AI,Folder 2 exception,https://pypi.org/pypi/deepeval/json,2026-12-01,2026-12-22
+TK-109,claude-monitor package,Maciek-roboblog,Folder 2 exception,https://pypi.org/pypi/claude-monitor/json,2026-12-16,2026-12-22
+TK-110,garak package,NVIDIA,Folder 2 exception,https://pypi.org/pypi/garak/json,2026-12-04,2026-12-22
+TK-111,repomix package,yamadashy,Folder 2 exception,https://registry.npmjs.org/repomix,2026-11-08,2026-12-22
+TK-112,headroom-ai package,Headroom Labs,Folder 2 exception,https://pypi.org/pypi/headroom-ai/json,2026-12-09,2026-12-22
+TK-113,serena-agent package,Oraios,Folder 2 exception,https://pypi.org/pypi/serena-agent/json,2026-10-19,2026-12-22
+TK-114,litellm package,BerriAI,Folder 2 exception,https://pypi.org/pypi/litellm/json,2026-12-19,2026-12-22
+TK-115,llmlingua package,Microsoft,Folder 2 exception,https://pypi.org/pypi/llmlingua/json,2024-04-09,2026-12-22
+TK-116,mcp-scan package,Invariant Labs / Snyk,Folder 2 exception,https://pypi.org/pypi/mcp-scan/json,2026-03-02,2026-12-22
+TK-117,@modelcontextprotocol/inspector package,Model Context Protocol,Folder 2 exception,https://registry.npmjs.org/@modelcontextprotocol/inspector,2026-12-18,2026-12-22
+TK-118,claude-mem package,thedotmack,Folder 2 exception,https://registry.npmjs.org/claude-mem,2026-12-21,2026-12-22
+TK-119,microsoft/markitdown repository,Microsoft,Folder 2 exception,https://github.com/microsoft/markitdown,undated,2026-12-22
+TK-120,github/spec-kit repository,GitHub,Folder 2 exception,https://github.com/github/spec-kit,undated,2026-12-22
+TK-121,@playwright/mcp package,Microsoft,Folder 2 exception,https://registry.npmjs.org/@playwright/mcp,2026-12-17,2026-12-22
+TK-122,chrome-devtools-mcp package,Google Chrome,Folder 2 exception,https://registry.npmjs.org/chrome-devtools-mcp,2026-12-17,2026-12-22
+TK-123,arize-phoenix package,Arize AI,Folder 2 exception,https://pypi.org/pypi/arize-phoenix/json,2026-12-19,2026-12-22
+TK-124,Frontend Design plugin listing,Anthropic,T1,https://claude.com/marketplace/plugins/frontend-design,2026-12-18,2026-12-22
+TK-125,Frontend Design LICENSE,Anthropic,T1,https://github.com/anthropics/claude-plugins-official/blob/main/plugins/frontend-design/LICENSE,undated,2026-12-22
+TK-126,Perplexity API MCP server documentation,Perplexity,T1,https://docs.perplexity.ai/docs/getting-started/integrations/mcp-server,undated,2026-12-22
+TK-127,Perplexity Computer MCP server documentation,Perplexity,T1,https://docs.perplexity.ai/docs/getting-started/integrations/computer-mcp-server,undated,2026-12-22
+TK-128,@perplexity-ai/mcp-server package,Perplexity,Folder 2 exception,https://registry.npmjs.org/@perplexity-ai/mcp-server,2026-11-25,2026-12-22
+TK-129,perplexity-web-api-mcp repository,mishamyrt,Folder 2 exception,https://github.com/mishamyrt/perplexity-web-api-mcp,undated,2026-12-22
+TK-130,perplexity-subscription-mcp package,PyPI project authors,Folder 2 exception,https://pypi.org/project/perplexity-subscription-mcp/,2026-03-12,2026-12-22
+TK-131,"Perplexity Terms of Service (Spanish page, effective 2027-01-01)",Perplexity,T1,https://www.perplexity.ai/es-MX/hub/legal/terms-of-service,effective 2027-01-01,2026-12-22
+TK-132,llm-council skill (Aldo10012),Aldo10012,Folder 2 exception,https://github.com/Aldo10012/llm-council,undated,2026-12-22
+TK-133,llm-council skill (gouveaero),gouveaero,Folder 2 exception,https://github.com/gouveaero/llm-council,undated,2026-12-22
+TK-134,council plugin (epicsagas),epicsagas,Folder 2 exception,https://github.com/epicsagas/council,undated,2026-12-22
+TK-135,llm-council MCP server (amiable-dev),amiable-dev,Folder 2 exception,https://github.com/amiable-dev/llm-council,undated,2026-12-22
+TK-136,llm-council-core package,amiable-dev,Folder 2 exception,https://pypi.org/pypi/llm-council-core/json,2026-12-22,2026-12-22
+TK-137,claude-skills-llm-council,aiwithremy,Folder 2 exception,https://github.com/aiwithremy/claude-skills-llm-council,undated,2026-12-22
+TK-138,council-review (archived),ngmeyer,Folder 2 exception,https://github.com/ngmeyer/council-review,undated,2026-12-22
+TK-139,Agent Skills for Context Engineering,Muratcan Koylan,Folder 2 exception,https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering,undated,2026-12-22
+TK-140,wshobson/agents plugin collection,wshobson,Folder 2 exception,https://github.com/wshobson/agents,undated,2026-12-22
+TK-141,alirezarezvani/claude-skills collection,alirezarezvani,Folder 2 exception,https://github.com/alirezarezvani/claude-skills,undated,2026-12-22
+TK-142,planning-with-files,OthmanAdi,Folder 2 exception,https://github.com/OthmanAdi/planning-with-files,undated,2026-12-22
+TK-143,planning-with-files package,OthmanAdi,Folder 2 exception,https://registry.npmjs.org/planning-with-files,2026-12-19,2026-12-22
+TK-144,humanizer,blader,Folder 2 exception,https://github.com/blader/humanizer,undated,2026-12-22
+TK-145,denfry/claude-skills (token-efficiency),denfry,Folder 2 exception,https://github.com/denfry/claude-skills,undated,2026-12-22
+TK-146,caveman repository,Julius Brussee,Folder 2 exception,https://github.com/juliusbrussee/caveman,undated,2026-12-22
+TK-147,@caveman-ai/cli package,Julius Brussee,Folder 2 exception,https://registry.npmjs.org/@caveman-ai/cli,2026-11-30,2026-12-22
+TK-148,agent-skills,Addy Osmani,Folder 2 exception,https://github.com/addyosmani/agent-skills,undated,2026-12-22
+TK-149,modelcontextprotocol/servers repository,Model Context Protocol,Folder 2 exception,https://github.com/modelcontextprotocol/servers,undated,2026-12-23
+TK-150,modelcontextprotocol/inspector repository,Model Context Protocol,Folder 2 exception,https://github.com/modelcontextprotocol/inspector,undated,2026-12-23
+TK-151,chrome-devtools-mcp repository,Google Chrome,Folder 2 exception,https://github.com/ChromeDevTools/chrome-devtools-mcp,undated,2026-12-23
+TK-152,mlflow/skills repository,MLflow,Folder 2 exception,https://github.com/mlflow/skills,undated,2026-12-23
+TK-153,microsoft/PyRIT repository,Microsoft,Folder 2 exception,https://github.com/microsoft/PyRIT,undated,2026-12-23
+TK-154,Spec Kit: supported AI coding agent integrations,GitHub,Folder 2 exception,https://github.github.com/spec-kit/reference/integrations.html,undated,2026-12-23
+TK-155,"Perplexity Terms of Service (es-MX page, updated 2026-01-23; stored copy of 2026-10-02)",Perplexity,T1,https://www.perplexity.ai/es-MX/hub/legal/terms-of-service,2026-01-23,2026-12-23
+TK-156,awesome-claude-code LICENSE,hesreallyhim,Folder 2 exception,https://github.com/hesreallyhim/awesome-claude-code/blob/main/LICENSE,undated,2026-12-23
+TK-157,microsoft/LLMLingua repository,Microsoft,Folder 2 exception,https://github.com/microsoft/LLMLingua,undated,2026-12-23
+GEM-57,Embeddings,Google,T1,https://aistudio.google.com/docs/embeddings.md,undated,2026-12-23
+OAI-53,Model page: gpt-realtime-2.1-mini,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini,undated,2026-12-23
+OAI-54,Model page: gpt-realtime-1.5,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-realtime-1.5,undated,2026-12-23
+GEM-58,Mid-conversation system instructions (preview),Google,T1,https://aistudio.google.com/docs/mid-conversation-instructions.md,undated,2026-12-23
+TK-158,DietrichGebert/ponytail repository,DietrichGebert,Folder 2 exception,https://github.com/DietrichGebert/ponytail,undated,2026-12-23
+TK-159,Ponytail releases,DietrichGebert,Folder 2 exception,https://github.com/DietrichGebert/ponytail/releases,2026-10-29 (newest in the copy read),2026-12-23
+TK-160,Ponytail skill for Claude: tested,JetBrains,T4,https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/,2026-07 (from URL),2026-12-23
+TK-161,Fission-AI/OpenSpec repository,Fission-AI,Folder 2 exception,https://github.com/Fission-AI/OpenSpec,undated,2026-12-23
+TK-162,OpenSpec releases,Fission-AI,Folder 2 exception,https://github.com/Fission-AI/OpenSpec/releases,2026-11-24 (newest in the copy read),2026-12-23
+TK-163,OpenSpec installation,Fission-AI,Folder 2 exception,https://github.com/Fission-AI/OpenSpec/blob/main/docs/installation.md,undated,2026-12-23
+TK-164,OpenSpec supported tools,Fission-AI,Folder 2 exception,https://github.com/Fission-AI/OpenSpec/blob/main/docs/supported-tools.md,undated,2026-12-23
+TK-165,affaan-m/ECC repository,affaan-m,Folder 2 exception,https://github.com/affaan-m/ECC,2026-10-01 (release 2.2.3),2026-12-23
+TK-166,garrytan/gstack repository,garrytan,Folder 2 exception,https://github.com/garrytan/gstack,2026-12-02 (newest version named),2026-12-23
+TK-167,Graphify repository,Graphify Labs,Folder 2 exception,https://github.com/safishamsi/graphify,undated,2026-12-23
+TK-168,ui-ux-pro-max-skill repository,nextlevelbuilder,Folder 2 exception,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,undated,2026-12-23
+TK-169,context-mode repository,mksglu,Folder 2 exception,https://github.com/mksglu/context-mode,undated,2026-12-23
+TK-170,BMAD-METHOD repository,bmad-code-org,Folder 2 exception,https://github.com/bmad-code-org/BMAD-METHOD,undated,2026-12-23
+TK-171,prompt-optimizer repository,linshenkx,Folder 2 exception,https://github.com/linshenkx/prompt-optimizer,undated,2026-12-23
+TK-172,Hookify README,Anthropic,Folder 2 exception,https://github.com/anthropics/claude-plugins-official/blob/main/plugins/hookify/README.md,undated,2026-12-23
+TK-173,Hookify LICENSE,Anthropic,Folder 2 exception,https://github.com/anthropics/claude-plugins-official/blob/main/plugins/hookify/LICENSE,undated,2026-12-23
+TK-174,Catch security issues as Claude writes code,Anthropic,T1,https://code.claude.com/docs/en/security-guidance,undated,2026-12-23
+TK-175,Security Guidance LICENSE,Anthropic,Folder 2 exception,https://github.com/anthropics/claude-plugins-official/blob/main/plugins/security-guidance/LICENSE,undated,2026-12-23
+TK-176,Claude Security LICENSE,Anthropic,Folder 2 exception,https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-security/LICENSE,undated,2026-12-23
+TK-177,semgrep/guardian repository,Semgrep,Folder 2 exception,https://github.com/semgrep/guardian,undated,2026-12-23
+TK-178,claude-remember repository,Digital Process Tools,Folder 2 exception,https://github.com/Digital-Process-Tools/claude-remember,undated,2026-12-23
+TK-179,GitHub issue search: issues created 2026-09-23 to 2026-12-09 in 31 repositories (own measurement),GitHub,Folder 2 exception,https://api.github.com/search/issues,undated,2026-12-23
+TK-180,GitHub topic pages: claude-code; claude-skills; mcp-server; context-engineering; prompt-engineering; prompt-optimization; llm-evaluation (stored copies of 2026-10-02 to 2026-12-20),GitHub,Folder 2 exception,https://github.com/topics/claude-code,undated,2026-12-23
+DSK-08,User Metadata Marker,DeepSeek,T1,https://api-docs.deepseek.com/guides/latest_reminder.md,undated,2026-12-23
+PPLX-38,Announcement: pplx-decider-v1.3 and pplx-decider-flash-v1.3 (official API forum),Perplexity,T1,https://community.perplexity.ai/t/were-rolling-out-pplx-decider-v1-3-and-pplx-decider-flash-v1-3-the-latest-version-of-our-open-weight-decision-models/6606,2026-11-12,2026-12-23
+PPLX-39,Model card: pplx-decider-v1.3,Perplexity,T1,https://huggingface.co/perplexity-ai/pplx-decider-v1.3,undated,2026-12-23
+RES-30,"""Don't Break the Cache"": An Evaluation of Prompt Caching (preprint)",Lumer et al.,T3,https://arxiv.org/abs/2601.06007,2026-01-31,2026-12-23
+RES-31,Can LLM Agents Really Debate? A Controlled Study of Multi-Agent Debate in Logical Reasoning (preprint),Wu; Li; Li,T3,https://arxiv.org/abs/2511.07784,2025-11-11,2026-12-23
+ANT-69,Claude Haiku 4.5 model card (Amazon Bedrock),Amazon Web Services,T4,https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-4-5.html,undated,2026-12-23
+COM-01,Midjourney parameters,gradually.ai,Community exception,https://www.gradually.ai/en/midjourney-parameters/,2026-12-20,2026-12-23
+COM-02,Midjourney guide,Blake Crosley,Community exception,https://blakecrosley.com/guides/midjourney,2026-12-22,2026-12-23
+COM-03,GPT-6.2 Sol: measured results by effort level,Artificial Analysis,Community exception,https://artificialanalysis.ai/models/gpt-6-2-sol,undated,2026-12-23
+COM-04,PR-Agent issue 5311: gpt-6.3-astra refuses temperature 0.2,PR-Agent users and maintainers (GitHub),Community exception,https://github.com/The-PR-Agent/pr-agent/issues/5311,2026-12-12,2026-12-23
+COM-05,Gemini Notebook model and context window,Kortex,Community exception,https://kortex-notebooklm.com/blog/gemini-notebook-model,2026-12-13,2026-12-23
+COM-06,NotebookLM in 2026,Glasp,Community exception,https://glasp.co/articles/notebooklm-2026,2026-11-05,2026-12-23
+COM-07,Hacker News comments on NotebookLM and context,Hacker News users,Community exception,https://hn.algolia.com/api/v1/search?query=notebooklm%20context&tags=comment&hitsPerPage=40,2026,2026-12-23
+COM-08,Claude Opus 4.8 caching: first-token time by model,Synthorai (DEV Community),Community exception,https://dev.to/synthorai/claude-opus-48-on-synthorai-caching-ttl-vs-4746-3mhm,2026-05-29 (measurements),2026-12-23
+COM-09,awesome-deepseek-prompts: V4 guide,LangGPT community,Community exception,https://github.com/langgptai/awesome-deepseek-prompts,2026-08,2026-12-23
+COM-10,A Practitioner's Guide to DeepSeek Prompt Engineering on V4,deepseekai.guide (unofficial),Community exception,https://deepseekai.guide/tutorials/deepseek-prompt-engineering/,2026-10-23,2026-12-23
+COM-11,Hacker News comments on DeepSeek V4 behavior,Hacker News users,Community exception,https://hn.algolia.com/api/v1/search?query=deepseek%20v4%20prompt&tags=comment&hitsPerPage=40,2026,2026-12-23
+COM-12,Perplexity Decider v1.3 report,MarkTechPost,Community exception,https://www.marktechpost.com/2026/11/13/perplexity-decider-v1-3-open-weight-decision-models-locate/,2026-11-13,2026-12-23
+COM-13,Ponytail benchmark: 480 Claude Code sessions,Upstash,Community exception,https://upstash.com/blog/ponytail-claude-code-benchmark,2026-12-14,2026-12-23
+COM-14,Claude Code token tools benchmark,LangWatch,Community exception,https://langwatch.ai/benchmarks/claude-code-token-tools,2026-11-16,2026-12-23
+COM-15,Five popular Claude Code plugins against plain Claude Code,Chase Hannegan (Chase AI),Community exception,https://chaseai.io/blog/claude-code-plugins-slowing-you-down,2026-11-17,2026-12-23
+COM-16,Hacker News comments on Superpowers,Hacker News users,Community exception,https://hn.algolia.com/api/v1/search?query=superpowers%20claude%20code&tags=comment&hitsPerPage=40,2025-10 to 2026-11,2026-12-23
+COM-17,Hacker News comments on Context7,Hacker News users,Community exception,https://hn.algolia.com/api/v1/search?query=context7&tags=comment&hitsPerPage=40,2026,2026-12-23
+COM-18,Hacker News comments on DSPy,Hacker News users,Community exception,https://hn.algolia.com/api/v1/search?query=dspy&tags=comment&hitsPerPage=40,2026,2026-12-23
+COM-19,Hacker News comments on LLM councils,Hacker News users,Community exception,https://hn.algolia.com/api/v1/search?query=llm%20council&tags=comment&hitsPerPage=40,2025-02 to 2026-10,2026-12-23
+COM-20,OpenSpec vs Spec Kit: hands-on comparison,Hashrocket,Community exception,https://hashrocket.com/blog/posts/openspec-vs-spec-kit-choosing-the-right-ai-driven-development-workflow-for-your-team,2025-10-21,2026-12-23
+COM-21,Open Spec Bench,John Davenport (CodeMySpec),Community exception,https://codemyspec.com/blog/open-spec-bench.pdf,2026-12-16,2026-12-23
+COM-22,Report on the Security Guidance plugin and its internal results,Help Net Security,Community exception,https://www.helpnetsecurity.com/2026/05/27/anthropic-claude-code-security-guidance-plugin/,2026-05-27,2026-12-23
+COM-23,"Claude Security beta: 189 agents, 2 hours, measured",shimo4228 (DEV Community),Community exception,https://dev.to/shimo4228/claude-security-beta-cost-output-accuracy-189-agents-2-hours-measured-1eji,2026-07-27,2026-12-23
+COM-24,Ponytail 5.4.0 release note,AI TLDR,Community exception,https://ai-tldr.dev/releases/dietrichgebert-ponytail-5-4-0/index.md,2026-12-12,2026-12-23

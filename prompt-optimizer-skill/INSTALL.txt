@@ -1,0 +1,48 @@
+PROMPT OPTIMIZER SKILL
+======================
+
+Works in any Claude chat. No dedicated project is needed.
+You upload one file: prompt-optimizer.zip. Do NOT unzip it.
+
+
+INSTALL (once)
+--------------
+1. Go to https://claude.ai and sign in.
+2. Open Settings > Capabilities and turn on "Code execution and file creation"
+   (in some accounts it is called "Create and edit files"). Skills need it.
+3. Upload the file. Claude has two menus; use the one you see:
+     - "Plugins" in the sidebar: click Add, then "Upload plugin".
+     - "Customize" in the sidebar: click Skills, "+", "Create skill", then
+       "Upload a skill".
+   Choose prompt-optimizer.zip.
+4. Check that "prompt-optimizer" appears in the list and is switched on.
+
+
+TEST IT
+-------
+Start a new chat, outside any project, and send:
+
+    Improve this prompt for the ChatGPT app: "write something about our new
+    opening hours"
+
+It works if you get a rewritten prompt and a short list of what changed.
+If you get a text about opening hours, start your message with:
+"Use the prompt-optimizer skill."
+
+
+USE IT
+------
+Say what you want and which AI it is for. Examples:
+
+    Improve this prompt for Claude Opus 5.6 (API, effort high): ...
+    Move this ChatGPT prompt to Perplexity: ...
+    Write a Midjourney V9 prompt for a village bakery poster, no people.
+
+If you do not name the exact model, Claude picks the provider's default and
+says so.
+
+
+UPDATE IT LATER
+---------------
+When you receive a newer prompt-optimizer.zip, delete the old skill in the same
+menu and upload the new file. An installed skill does not update by itself.

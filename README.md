@@ -1,0 +1,30 @@
+# Prompt guides for AI models
+
+Practical guides for writing better prompts for Claude, GPT, Gemini, Perplexity, NotebookLM, Midjourney, Grok, Mistral, DeepSeek, Meta, Qwen and Copilot. Checked against the providers' own documentation and updated about once a month.
+
+Last updated: 2026-12-23. See [what changed](CHANGELOG.md).
+
+## Pick what you need
+
+| You want to | Use | How |
+|---|---|---|
+| Have Claude improve your prompts in any chat | **Optimizer skill** | Download [prompt-optimizer.zip](downloads/prompt-optimizer.zip), don't unzip it, and follow [INSTALL.txt](prompt-optimizer-skill/INSTALL.txt) |
+| Set up a Claude project that improves prompts | **Optimizer pack**, 68 short guides | Download [prompt-optimizer-pack.zip](downloads/prompt-optimizer-pack.zip), unzip it, and follow its [README](<prompt-optimizer-pack/for user/README.txt>) or the [illustrated guide](<prompt-optimizer-pack/for user/Illustrated guide.pdf>) |
+| Read the full advice with its sources | **Library**, 576 sources | Open [prompt-engineering-library](prompt-engineering-library/README.md) |
+
+The skill and the pack contain the same guides. If you are new to this, start with the skill.
+
+To download from GitHub, open the .zip link and click the download button.
+
+**Example.** You send: "Improve this prompt for the ChatGPT app: write something about our new opening hours." You get back a finished prompt to copy, the settings to use, and a short list of what changed. The optimizer improves your prompt; it does not carry it out.
+
+## Getting updates
+
+Copies you uploaded to Claude do not update by themselves. When [CHANGELOG.md](CHANGELOG.md) shows something you use, download the new .zip. For the skill, delete the old one in Claude and upload the new file. For the pack, replace the listed guides in your project.
+
+## Good to know
+
+- AI models change often. For a setting that matters, check the provider's page as well.
+- The guides are independent. They are not made or endorsed by any of the companies named.
+- The guides paraphrase official documentation, and the library lists each source. The backchannel and interruption settings in the Gemini Live Duplex 1 guide are quoted from Google's documentation, because they must be used exactly as written.
+- Tools in the Claude toolkit were assessed from their documentation and published tests. They were not installed or tested for this library.
