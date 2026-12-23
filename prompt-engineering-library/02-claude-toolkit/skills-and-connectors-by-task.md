@@ -60,7 +60,7 @@ Which skill or connector helps with an everyday task, and how to name it in a pr
 | Word, Excel, PowerPoint, PDF | Built-in skills | Needs code execution on; all plans [ANT-70] [ANT-74] |
 | Gmail, Google Calendar, Google Drive | Connectors of the same names | All users. Drive changes only files Claude created [ANT-73] |
 | Google Docs, Sheets, Slides | Three separate connectors | No charts in Slides [ANT-73] |
-| Outlook, Teams, OneDrive, SharePoint | Microsoft 365 | Work or school account and administrator consent [TK-14] |
+| Outlook, Teams, OneDrive, SharePoint | Microsoft 365 | Work or school account and administrator consent [TK-14]. The pricing page lists it from Pro [ANT-83], the older documentation page on every plan |
 | Team chat, notes, tasks | Slack, Notion, Atlassian, Asana, ClickUp, Linear, monday.com, Todoist | Listed [ANT-80] |
 | Meeting transcripts | Granola, Fireflies, Read AI, tl;dv | Listed [ANT-80] |
 | Design and diagrams | Canva, Adobe, Figma, Miro, Lucid | Listed [ANT-80] |

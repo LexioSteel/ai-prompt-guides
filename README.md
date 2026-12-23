@@ -9,14 +9,14 @@ Last updated: 2026-12-23. See [what changed](CHANGELOG.md).
 | You want to | Use | How |
 |---|---|---|
 | Have Claude improve your prompts in any chat | **Optimizer skill** | Download [prompt-optimizer.zip](downloads/prompt-optimizer.zip), don't unzip it, and follow [INSTALL.txt](prompt-optimizer-skill/INSTALL.txt) |
-| Set up a Claude project that improves prompts | **Optimizer pack**, 69 short guides | Download [prompt-optimizer-pack.zip](downloads/prompt-optimizer-pack.zip), unzip it, and follow its [README](<prompt-optimizer-pack/for user/README.txt>) or the [illustrated guide](<prompt-optimizer-pack/for user/Illustrated guide.pdf>) |
-| Read the full advice with its sources | **Library**, 602 sources | Open [prompt-engineering-library](prompt-engineering-library/README.md) |
+| Set up a Claude project that improves prompts | **Optimizer pack**, 70 short guides | Download [prompt-optimizer-pack.zip](downloads/prompt-optimizer-pack.zip), unzip it, and follow its [README](<prompt-optimizer-pack/for user/README.txt>) or the [illustrated guide](<prompt-optimizer-pack/for user/Illustrated guide.pdf>) |
+| Read the full advice with its sources | **Library**, 657 sources | Open [prompt-engineering-library](prompt-engineering-library/README.md) |
 
 The skill and the pack contain the same guides. If you are new to this, start with the skill.
 
 To download from GitHub, open the .zip link and click the download button.
 
-**Example.** You send: "Improve this prompt for the ChatGPT app: write something about our new opening hours." You get back a finished prompt to copy, the settings to use, and a short list of what changed. When a skill or connector would clearly help with the task, the answer also says which one and how to use it. The optimizer improves your prompt; it does not carry it out.
+**Example.** You send: "Improve this prompt for the ChatGPT app: write something about our new opening hours." You get back a finished prompt to copy, the settings to use, and a short list of what changed. When a skill or connector would clearly help with the task, the answer also says which one and how to use it. If you can use any AI, write "you choose" and it picks one that suits the task. The optimizer improves your prompt; it does not carry it out.
 
 ## Getting updates
 

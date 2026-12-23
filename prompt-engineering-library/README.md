@@ -1,6 +1,6 @@
 # Prompt engineering library
 
-Reference files for writing prompts across AI systems, and for getting more out of Claude. Claims point to a source in [sources.csv](sources.csv), 602 in total.
+Reference files for writing prompts across AI systems, and for getting more out of Claude. Claims point to a source in [sources.csv](sources.csv), 657 in total.
 
 ## Where to start
 
@@ -8,6 +8,7 @@ Reference files for writing prompts across AI systems, and for getting more out 
 |---|---|
 | Write a good prompt for any model | [Universal principles](01-best-practices/00-universal-principles.md), which has a template to copy |
 | Move a prompt from one AI to another | [Cross-model matrix](01-best-practices/02-cross-model-matrix.md) |
+| Decide which AI suits a task | [Choosing a model](01-best-practices/03-choosing-a-model.md) |
 | Prompt a specific model | The provider's overview below, then the model file |
 | Know what research supports | [Research evidence](01-best-practices/01-research-evidence.md) |
 | Find a skill or connector for a task | [Skills and connectors by task](02-claude-toolkit/skills-and-connectors-by-task.md) |

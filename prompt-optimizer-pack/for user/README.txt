@@ -16,6 +16,7 @@ This pack turns Claude (an AI assistant) into a prompt editor. You give it your
 rough prompt and say which AI it is for. It gives you back a better prompt,
 ready to copy and paste into that AI. When an add-on would clearly help with your
 task, such as a link to your email, it also tells you which one and how to use it.
+If another AI would suit the task clearly better, it says so.
 
 There are two ways to use it. Choose one:
 
@@ -36,7 +37,7 @@ WHAT IS IN THE PACK
   for user           This README and the illustrated guide. Read these.
                      Do NOT upload them to Claude.
 
-  upload to Claude   69 instruction files written for the AI, for way A.
+  upload to Claude   70 instruction files written for the AI, for way A.
                      You do not need to read or change them.
 
   Claude skill       One file, prompt-optimizer.zip, for way B.
@@ -72,7 +73,7 @@ STEP 3. Upload the files
   a. On the project page, find the files area on the right side.
   b. Click the "+" button and choose to upload from your computer.
   c. Open the folder "upload to Claude".
-  d. Click one file, then press Ctrl + A to select all 69 (Mac: Command + A).
+  d. Click one file, then press Ctrl + A to select all 70 (Mac: Command + A).
   e. Click "Open" and wait until every file has finished loading.
 
 STEP 4. Add the instructions
@@ -114,6 +115,7 @@ PART 2: USE THE PROJECT (every time)
       - Settings           what to select in the other AI, if anything
       - What changed       the reasons, in short
       - Helpful tools      an add-on that would help with this task, if there is one
+      - Better fit         another AI, only if it is clearly better for this task
       - Fill in            blanks such as [deadline] that only you can complete
      It leaves out the parts that are not needed. Most prompts need no add-on.
      A suggested add-on is optional unless the answer says otherwise.
@@ -204,6 +206,12 @@ WHAT TO WRITE FOR "AI I WILL USE"
   App or API? If you type in a website or a phone app, the answer is "app".
   "API" is for programmers who connect software to an AI.
 
+  Free to use any AI? Write "you choose". Claude picks one that suits the task and
+  says why. If you can use only some, name them: "ChatGPT or Gemini".
+  For most everyday tasks the leading AIs are about equal, so there is no need to
+  switch. The choice matters most for pictures, video, music, large sets of
+  documents, and very hard tasks.
+
   Covered: Claude, ChatGPT and other GPT models, Gemini, Perplexity, NotebookLM,
   Midjourney, Grok, Mistral, DeepSeek, Meta (Muse and Llama), Qwen and
   Microsoft Copilot. For another AI, the optimizer uses general rules.
@@ -246,8 +254,8 @@ IF SOMETHING GOES WRONG
       under the gear icon: Project settings > General > Project instructions.
 
   The upload fails, or Claude says there is no room
-      Upload in smaller groups. If space is the problem, upload only the four
-      files that start with 00, 01, 02 and 03, plus the files whose names begin with
+      Upload in smaller groups. If space is the problem, upload only the five
+      files that start with 00, 01, 02, 03 and 04, plus the files whose names begin with
       the AI you use, such as "gpt" for ChatGPT.
 
   Claude refuses files that end in .md

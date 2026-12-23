@@ -68,7 +68,7 @@ Limits:
 | Meetings and free time | Google Calendar | Finds shared free times; creates and changes events |
 | Files in Google Drive | Google Drive | Searches and reads. Changes, moves or shares only files Claude created. Does not see images inside documents |
 | Edit a Google Doc, Sheet or Slides deck | Google Docs, Google Sheets or Google Slides | Separate connectors from Drive. Cannot add charts to Slides |
-| Outlook, Teams, OneDrive, SharePoint | Microsoft 365 | Work or school account only, and an administrator must approve it. Sending and changing may be switched off |
+| Outlook, Teams, OneDrive, SharePoint | Microsoft 365 | Work or school account only, an administrator must approve it, and it may need a paid plan. Sending and changing may be switched off |
 | Team chat | Slack | |
 | Notes and wikis | Notion; Atlassian for Confluence | |
 | Tasks and projects | The one in use: Asana, Atlassian (Jira), ClickUp, Linear, monday.com, Todoist | |
