@@ -28,3 +28,7 @@ Copies you uploaded to Claude do not update by themselves. When [CHANGELOG.md](C
 - The guides are independent. They are not made or endorsed by any of the companies named.
 - The guides paraphrase official documentation, and the library lists each source. The backchannel and interruption settings in the Gemini Live Duplex 1 guide are quoted from Google's documentation, because they must be used exactly as written.
 - Tools in the Claude toolkit were assessed from their documentation and published tests. They were not installed or tested for this library.
+
+## License
+
+You may copy, change and share these guides, including commercially, under [Creative Commons Attribution 4.0](LICENSE) (CC BY 4.0). Credit "AI prompt guides" with a link to this repository, link the license, and say if you made changes. Text quoted from other publishers, and product names, belong to their owners.
