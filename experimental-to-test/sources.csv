@@ -1,0 +1,69 @@
+id,title,publisher,type,url,published,seen,accessed
+CX-01,Claude 5-minute prompt cache vs GPT 30-minute cache,Requesty blog,vendor,https://www.requesty.ai/blog/claude-5-minute-prompt-cache,2026-12-01,2026-12-23,2026-12-23
+CX-02,Discussion of the prompt cache article (464 points),Hacker News,forum,https://news.ycombinator.com/item?id=50717029,2026-12-01,2026-12-15,2026-12-23
+CX-03,Back to Plain Claude Code After Five Token-Saving Tools,Mateusz Sowiński,personal blog,https://www.mateusz-dev.pl/blog/posts/back-to-plain-claude-code,2026-12-10,2026-12-23,2026-12-23
+CX-04,Claude Opus 5.6 and Sonnet 5.6: which reasoning effort to use,Vals AI,independent test,https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation,2026-12-22,2026-12-23,2026-12-23
+CX-05,"How to make your AI stop building slop (we tested 1,100 websites)",daily.dev on DEV Community,"independent test, publisher promotes own resources",https://dev.to/dailydotdev/how-to-make-your-ai-stop-building-slop-we-tested-1100-websites-4e59,2026-12-17,2026-12-21,2026-12-23
+CX-06,Slop Bench results; exact rule wording read in github.com/dailydotdev/slop-bench,daily.dev,"independent test, publisher promotes own resources",https://daily.dev/slop-bench/,2026-12,2026-12-23,2026-12-23
+CX-07,Portal by Spotify cut my Claude Code token usage by 90%,Spotify Engineering,maker,https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90,2026-09-03,2026-12-23,2026-12-23
+CX-08,Discussion of the Spotify article (278 points),Hacker News,forum,https://news.ycombinator.com/item?id=49571465,2026-09-04,2026-12-05,2026-12-23
+CX-09,I measured what my Claude Code setup costs on every request,Murat Sert on DEV Community,maker,https://dev.to/msertdev/i-measured-what-my-claude-code-setup-costs-on-every-request-most-of-my-skills-had-gone-blank-2eg3,2026-11-12,2026-11-16,2026-12-23
+CX-10,"More Skills, Worse Agents? Skill Shadowing Degrades Performance",ICML 2026 workshop poster (Song and Wei),paper,https://icml.cc/virtual/2026/77891,2026,2026-12-23,2026-12-23
+CX-11,My coding agent kept undoing things we'd already decided,Thomas Knee on DEV Community,maker,https://dev.to/tom-at-align/my-coding-agent-kept-undoing-things-wed-already-decided-1od5,2026-11-12,2026-11-20,2026-12-23
+CX-12,LLM Wiki idea note and its comments,"Andrej Karpathy, GitHub Gist",personal note and user comments,https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f,2026-04-04,2026-12-12,2026-12-23
+CX-13,Ask HN: How do you manage your AI agents' context across clients and projects? (103 points),Hacker News,forum,https://news.ycombinator.com/item?id=50403153,2026-11-07,2026-12-21,2026-12-23
+CX-14,I Tried 23 Viral Claude Skills. These Are the Best,"Frank Andrade, Artificial Corner","newsletter, sells courses",https://artificialcorner.com/p/viral-claude-skills,2026-11-01,2026-12-23,2026-12-23
+CX-15,"Best Agent Skills: Top 20 on GitHub, week to 16 Dec 2026",aiagents.org.uk,popularity chart,https://aiagents.org.uk/best-agent-skills/,2026-12-23,2026-12-23,2026-12-23
+CX-16,I spent 78 hours making and testing Claude skills,Use Ai to Write (Substack),"newsletter, promotes own collection",https://useaitowrite.substack.com/p/i-spent-78-hours-making-and-testing,2026-10-27,2026-10-28,2026-12-23
+CX-17,mattpocock/skills (grilling and handoff skills read in full),"Matt Pocock, GitHub",maker,https://github.com/mattpocock/skills,2026-12-23,2026-11-21 (stars); 2026-12-23 (files),2026-12-23
+CX-18,"The Daily Claude, 2026-12-17",The Daily Claude newsletter,newsletter summarizing Reddit and Hacker News,https://buttondown.com/thedailyclaude/archive/the-daily-claude-2026-12-17/,2026-12-17,2026-12-23,2026-12-23
+CX-19,I Made Claude Code and Codex Argue About My Code Until They Agreed,nunc on DEV Community,user,https://dev.to/nunc/i-made-claude-code-and-codex-argue-about-my-code-until-they-agreed-1pkd,2026-07-22,2026-12-14,2026-12-23
+CX-20,LeaderboardCoup: skills.sh campaign delivers a Windows infostealer,JFrog Security Research,security research,https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/,2026-12-21 (updated 2026-12-24),2026-12-25,2026-12-25
+CX-21,Let Local Models Do the Heavy Lifting: 70 measured sessions,Jeethendra Kumar on DEV Community,maker,https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h,2026-12-08,2026-12-14,2026-12-23
+CX-22,"Ask HN: Where did you move to from Claude Code (1,363 points)",Hacker News,forum,https://news.ycombinator.com/item?id=51002896,2026-12-22,2026-12-23,2026-12-23
+CX-23,"Best Claude Skills for Work: 5 Free Skills, Tested",AI for Mortals,"independent test, newsletter",https://www.aiformortals.co/blog/best-claude-skills,2026-11-03,2026-12-23,2026-12-23
+CX-24,How Claude Code uses prompt caching,Anthropic,official,https://code.claude.com/docs/en/prompt-caching,undated,2026-12-23,2026-12-23
+CX-25,Claude's 'I have ADHD' skill,Android Authority,"press, user test",https://androidauthority.com/claude-i-have-adhd-skill-how-use-3697353,2026-08-23,unknown,2026-12-23
+CX-26,i-have-adhd evaluation results (evals/RESULTS.md),"Ayoub Ghriss, GitHub",maker,https://github.com/ayghri/i-have-adhd,2026-08-02,2026-12-23,2026-12-23
+CX-27,Archify review,andrew.ooo,AI-run publication,https://andrew.ooo/posts/archify-review-verified-architecture-diagrams-agent-skill/,2026-09-14,2026-12-23,2026-12-23
+CX-28,last30days security notes (SECURITY.md),"Matt Van Horn, GitHub",maker,https://github.com/mvanhorn/last30days-skill,2026-12-21,2026-12-23,2026-12-23
+CX-29,notebooklm-py security notes (SECURITY.md),"Teng Lin, GitHub",maker,https://github.com/teng-lin/notebooklm-py,2026-12-20,2026-12-23,2026-12-23
+CX-30,TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents,arXiv preprint (Li et al.),maker preprint,https://arxiv.org/abs/2610.22732,2026-10-19,2026-11-21,2026-12-23
+CX-31,Show HN: An open-source linter for SKILL.md (34 points),Hacker News,maker and forum,https://news.ycombinator.com/item?id=50889337,2026-12-14,2026-12-20,2026-12-23
+CX-32,Show HN: Get your coding agent off ~2019 JavaScript (449 points),Hacker News,maker and forum,https://news.ycombinator.com/item?id=50443812,2026-11-10,2026-12-14,2026-12-23
+CX-33,Reduce Claude Code Tokens: 10 Tested Tools,ComputingForGeeks,"independent test, one task",https://computingforgeeks.com/reduce-claude-code-token-usage-tools/,2026-04-21,2026-12-22,2026-12-23
+CX-34,AI agents tricked into recommending malicious GitHub repositories,Help Net Security,press on security research,https://www.helpnetsecurity.com/2026/07/21/github-repos-malware-campaign-fakegit-ai-agents/,2026-07-21,unknown,2026-12-23
+CX-35,Token-saving tools for coding agents: claims and third-party studies,Florian Bruniaux,"roundup, author contributed to RTK",https://cc.bruniaux.com/token-savings/,2026-09-30,2026-12-23,2026-12-23
+CX-36,I Tested Every Viral Claude Cheat Code,zachdoesAI,"blog, sells a course",https://zachdoesai.com/guides/claude-cheat-codes,2026-08,unknown,2026-12-23
+CX-37,Show HN: plugin that switches when you hit refusals (141 points),Hacker News,maker and forum,https://news.ycombinator.com/item?id=51001491,2026-12-22,2026-12-23,2026-12-23
+CX-38,Claude Code Ignoring CLAUDE.md? See What's in Its Context,Reporails on DEV Community,maker,https://dev.to/reporails/claude-code-ignoring-claudemd-see-whats-in-its-context-3j8m,2026-11-05,2026-11-12,2026-12-23
+CX-39,GitHub topic page: claude-skills (star counts),GitHub,popularity list,https://github.com/topics/claude-skills,2026-12-20,2026-12-20,2026-12-23
+CX-40,GitHub topic page: claude-code (star counts),GitHub,popularity list,https://github.com/topics/claude-code,2026-12-03,2026-12-03,2026-12-23
+CX-41,GitHub topic page: token-optimization (star counts),GitHub,popularity list,https://github.com/topics/token-optimization,2026-12-13,2026-12-13,2026-12-23
+CX-42,GitHub topic page: claude (star counts),GitHub,popularity list,https://github.com/topics/claude,2026-11-15,2026-11-15,2026-12-23
+CX-43,How I use Claude Code today (thread of 12 habits),Boris Cherny on X,"maker, social post",https://x.com/bcherny/status/2135821781680509089,2026-12-23,2026-12-23,2026-12-23
+CX-44,Habit 4: give Claude a way to check its work,Boris Cherny on X,"maker, social post",https://x.com/bcherny/status/2135821789733499201,2026-12-23,2026-12-23,2026-12-23
+CX-45,"How Boris Cherny uses Claude Code, with worked examples",Sulat,"blog, one user's trials",https://news.sulat.com/2026/12/24/boris-cherny-claude-code-workflow/,2026-12-24 (site's time zone),2026-12-23,2026-12-23
+CX-46,How to make Claude instantly 28% better + 16 other power user hacks,Ruben Hassid on X,"social post, sells a newsletter",https://x.com/rubenhassid/article/2120049538635636987,2026-11-10,2026-12-23,2026-12-23
+CX-47,"Give me 3 mins, and I will make you better at Claude",Ruben Hassid on X,"social post, sells a newsletter",https://x.com/rubenhassid/status/2113948625927852196,2026-10-24,2026-12-23,2026-12-23
+CX-48,"If you use Claude every day, let it dream",Charlie Hills on X,"social post, sells a course",https://x.com/charliejhills/status/2119418550360416262,2026-11,2026-12-23,2026-12-23
+CX-49,Reducing cost and improving performance with Claude Platform,Anthropic,official,https://claude.com/blog/reducing-cost-and-improving-performance-with-claude-platform,2026-09-08 (later updated),2026-09-29,2026-12-23
+CX-50,Anthropic measured old prompt habits; we tested,GWT Lab Daily,"newsletter, small test",https://buttondown.com/gwt-lab-daily/archive/anthropic-measured-old-prompt-habits-we-tested/,2026-12-10,2026-12-23,2026-12-23
+CX-51,Claude Token Usage: How to Get 3x More From Every Limit (first part read),Shoopy on X,social post,https://x.com/0xShoopy/status/2120510217741861073,2026-11,2026-12-23,2026-12-23
+CX-52,Things that make Claude Code good (9 tips),Jahir Sheikh on X,"user, social post",https://x.com/jahirsheikh8/status/2134209744869224849,2026-12-19,2026-12-23,2026-12-23
+CX-53,AINews recap of X and Reddit,Latent Space,newsletter summarizing X and Reddit,https://latent.space/p/ainews-openhands-micro1/,2026-12,2026-12-23,2026-12-23
+CX-54,Claude 5.6 vs 5.5: are skills still needed? (Japanese),itoken_lab on Zenn,test by a skill maker,https://zenn.dev/itoken_lab/articles/claude-5-6-vs-5-5-skills,2026-12-23,2026-12-23,2026-12-23
+CX-55,"AI Signal, 2026-11-24",AI Signal newsletter,AI-generated newsletter summarizing Reddit,https://buttondown.com/ai-signal/archive/ai-signal-november-24-2026/,2026-11-24,2026-12-23,2026-12-23
+CX-56,"The Daily Claude, 2026-10-15",The Daily Claude newsletter,newsletter summarizing Reddit and Hacker News,https://buttondown.com/thedailyclaude/archive/the-daily-claude-2026-10-15/,2026-10-15,2026-12-22,2026-12-23
+CX-57,"The Daily Claude, 2026-10-01",The Daily Claude newsletter,newsletter summarizing Reddit and Hacker News,https://buttondown.com/thedailyclaude/archive/the-daily-claude-2026-10-01/,2026-10-01,2026-12-18,2026-12-23
+CX-58,"The Daily Claude, 2026-12-03",The Daily Claude newsletter,newsletter summarizing Reddit and Hacker News,https://buttondown.com/thedailyclaude/archive/the-daily-claude-2026-12-03/,2026-12-03,2026-12-22,2026-12-23
+CX-59,8 AI skills from Lauren Tan's pstack,BuBBliK on X,social post,https://x.com/k1rallik/status/2133991210545246212,2026-12-18,2026-12-23,2026-12-23
+CX-60,"Bluesky search: claude skill, top posts since 2026-11-20",Bluesky,forum search,https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=claude%20skill&sort=top&since=2026-11-20T00:00:00Z&limit=50,2026-12-23,2026-12-23,2026-12-23
+CX-61,"AI Signal, 2026-12-01",AI Signal newsletter,AI-generated newsletter summarizing Reddit,https://buttondown.com/ai-signal/archive/ai-signal-december-01-2026/,2026-12-01,2026-12-23,2026-12-23
+CX-62,"AI Signal, 2026-11-10",AI Signal newsletter,AI-generated newsletter summarizing Reddit,https://buttondown.com/ai-signal/archive/ai-signal-november-10-2026/,2026-11-10,2026-12-23,2026-12-23
+CX-63,"AI Signal, 2026-12-22",AI Signal newsletter,AI-generated newsletter summarizing Reddit,https://buttondown.com/ai-signal/archive/ai-signal-december-22-2026/,2026-12-22,2026-12-23,2026-12-23
+CX-64,"The Daily Claude, 2026-11-12",The Daily Claude newsletter,newsletter summarizing Reddit and Hacker News,https://buttondown.com/thedailyclaude/archive/the-daily-claude-2026-11-12/,2026-11-12,2026-12-17,2026-12-23
+CX-65,"Reddit MCP Server for Claude: Setup, Search API, Limits",Hyperresearch,vendor guide,https://hyperresearch.ai/guides/reddit-mcp,2026-11-15,2026-12-23,2026-12-23
+CX-66,Reddit bot rules for AI agents (2026),Reduck,vendor guide,https://reduck.ai/use-cases/reddit-bot-rules-ai-agents,2026,2026-12-23,2026-12-23
+CX-67,XMCP: A Complete Guide to X's Official MCP Server,OpenTweet,vendor guide,https://opentweet.io/blog/xmcp-x-official-mcp-server-guide,2026-07-04,2026-12-23,2026-12-23
+CX-68,X API pay-per-usage pricing,X,official,https://docs.x.com/x-api/getting-started/pricing,undated,2026-10-27,2026-12-23

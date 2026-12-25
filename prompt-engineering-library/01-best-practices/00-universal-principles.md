@@ -126,11 +126,11 @@ Done when: [checks the answer must pass]
 - **Evidence:** [ANT-04], [OAI-13], [GEM-22], [GEM-23], [XAI-02], T1, High
 
 ### 15. Leave sampling settings alone
-- **Practice:** Remove temperature, top_p and top_k from older prompts and code. Get consistency from a schema, examples and exact instructions. Mistral is the exception.
-- **Applies to:** Claude, GPT-6 family, Gemini 3.6 and later, Grok, DeepSeek in thinking mode; API
+- **Practice:** Remove temperature, top_p and top_k from older prompts and code. Get consistency from a schema, examples and exact instructions. Exceptions: Mistral advises low values for exact tasks, Grok wants `temperature` 0.7 and `top_p` 0.95 sent explicitly, and Muse Spark Open uses 1.0 for both.
+- **Applies to:** Claude, GPT-6 family, Gemini 3.6 and later, DeepSeek in thinking mode; API
 - **Why it works:** These settings are rejected, ignored or discouraged. Even 0 never guaranteed identical answers.
 - **Example:** Before: `temperature: 0`. After: no temperature, plus `Return exactly: {"label": "...", "reason": "..."}`.
-- **Evidence:** [ANT-02], [ANT-45], [OAI-06], [GEM-22], [XAI-03], [DSK-02], [PPLX-05], T1, High; exception [MIS-06]
+- **Evidence:** [ANT-02], [ANT-45], [OAI-06], [GEM-22], [DSK-02], [PPLX-05], T1, High; exceptions [MIS-06], [XAI-03], [MET-07]
 
 ## Output
 

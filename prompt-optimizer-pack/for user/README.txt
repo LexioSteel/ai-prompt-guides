@@ -14,7 +14,13 @@ way.
 
 This pack turns Claude (an AI assistant) into a prompt editor. You give it your
 rough prompt and say which AI it is for. It gives you back a better prompt,
-ready to copy and paste into that AI.
+ready to copy and paste into that AI. When an add-on would clearly help with your
+task, such as a link to your email, it also tells you which one and how to use it.
+If another AI would suit the task clearly better, it says so.
+
+It can also write a prompt from an idea, shorten one, repair one that gave a bad
+answer, move one to another AI, and more. Part 4 lists all 12 features, each with a
+message to copy.
 
 There are two ways to use it. Choose one:
 
@@ -35,7 +41,7 @@ WHAT IS IN THE PACK
   for user           This README and the illustrated guide. Read these.
                      Do NOT upload them to Claude.
 
-  upload to Claude   68 instruction files written for the AI, for way A.
+  upload to Claude   70 instruction files written for the AI, for way A.
                      You do not need to read or change them.
 
   Claude skill       One file, prompt-optimizer.zip, for way B.
@@ -71,7 +77,7 @@ STEP 3. Upload the files
   a. On the project page, find the files area on the right side.
   b. Click the "+" button and choose to upload from your computer.
   c. Open the folder "upload to Claude".
-  d. Click one file, then press Ctrl + A to select all 68 (Mac: Command + A).
+  d. Click one file, then press Ctrl + A to select all 70 (Mac: Command + A).
   e. Click "Open" and wait until every file has finished loading.
 
 STEP 4. Add the instructions
@@ -112,8 +118,11 @@ PART 2: USE THE PROJECT (every time)
       - Optimized prompt   the new text
       - Settings           what to select in the other AI, if anything
       - What changed       the reasons, in short
+      - Helpful tools      an add-on that would help with this task, if there is one
+      - Better fit         another AI, only if it is clearly better for this task
       - Fill in            blanks such as [deadline] that only you can complete
-     It leaves out the parts that are not needed.
+     It leaves out the parts that are not needed. Most prompts need no add-on.
+     A suggested add-on is optional unless the answer says otherwise.
 
   4. Copy the optimized prompt, complete any blanks, and paste it into the AI
      you named.
@@ -122,6 +131,8 @@ PART 2: USE THE PROJECT (every time)
       "Make it shorter."
       "The reader is a customer, not a colleague."
       "I tried it and the answer was too formal. Fix the prompt."
+      "Is there a skill or connector that would help with this?"
+     Part 4 lists everything you can ask for.
 
 
 PART 3: INSTALL AND USE THE SKILL (way B)
@@ -158,10 +169,96 @@ USE (every time)
       Move this ChatGPT prompt to Perplexity: ...
       Write a Midjourney prompt for a village bakery poster, no people.
 
-  The answer has the same parts as in Part 2, step 3.
+  The answer has the same parts as in Part 2, step 3. Part 4 lists everything you
+  can ask for.
 
 
-PART 4: KEEP IT UP TO DATE
+PART 4: ALL THE FEATURES
+========================
+
+Each feature is something you can ask for. Copy the message, replace the parts in
+[brackets] and send it in the project (way A) or in any chat (way B). The
+numbers are the same as in the illustrated guide, pages 10 to 12.
+
+With the skill, if Claude answers in a different way than you expected, start the
+message with "Use the prompt-optimizer skill."
+
+WORK ON A PROMPT
+
+  1. Improve a rough prompt
+     You have a first version. It adds what the AI needs to know.
+      Improve this prompt for [ChatGPT]: [your prompt]
+
+  2. Write a prompt from an idea
+     You know what you want, but not how to ask for it.
+      Write a prompt for [Gemini]. I want [a weekly meal plan for four people,
+      without fish].
+
+  3. Shorten a prompt
+     It removes repeated and useless text and keeps your rules.
+      Make this prompt for [Claude] shorter. Keep every rule: [your prompt]
+
+  4. Repair a prompt that gave a bad answer
+     Say what was wrong. It changes the prompt so that it does not happen again.
+      I used this prompt in [ChatGPT]: [your prompt]
+      The answer was [too long and too technical]. Fix the prompt.
+
+  5. Move a prompt to another AI
+     Each AI likes to be asked in its own way.
+      Move this [ChatGPT] prompt to [Perplexity]: [your prompt]
+
+GET ADVICE
+
+  6. Choose the best AI for a task
+     It names one and says why. If several are about equal, it says so.
+      Which AI should I use to [make a realistic photo of a bakery window]? You
+      choose, and write the prompt for it.
+
+  7. Find a helpful add-on
+     A skill or connector can save you copying and pasting.
+      Is there a skill or connector in [Claude] that would help me [summarize my
+      emails every week]?
+
+  8. Choose the settings
+     For example, which model to select and how long the AI should think.
+      Which settings should I use in [Claude] for this prompt? [your prompt]
+
+SPECIAL PROMPTS
+
+  9. Pictures, video, music and voice
+     These need a different kind of prompt. It knows the rules for Midjourney,
+     ChatGPT images, and Gemini images, video, music and voice.
+      Write a [Midjourney] prompt for [a village bakery poster, no people].
+
+  10. A prompt you can use again
+     It puts blanks where the details change each time.
+      Turn this into a prompt for [ChatGPT] that I can reuse every week, with
+      blanks for what changes: [your prompt]
+
+  11. Two versions to choose from
+     Normally you get one. Ask if you want to compare.
+      Give me two versions of this prompt for [Gemini]: one [formal], one
+      [friendly]. [your prompt]
+
+  12. A second AI as a checker
+     Useful for important work. A different AI can notice other mistakes.
+      I wrote [a contract summary] with [ChatGPT]. Write a prompt so that
+      [Claude] can check it for mistakes.
+
+WITH EVERY FEATURE
+  - You can continue in the same chat: "Make it shorter", "The reader is a child".
+  - The new prompt stays in the language of your own prompt. Want another one? Say
+    so: "Write the prompt in French."
+  - You can combine features: "Shorten this prompt and move it to Gemini."
+
+WHAT IT DOES NOT DO
+  - It does not carry out the prompt. You paste the result into the AI you chose.
+  - It does not open other AIs, connect accounts or change settings for you.
+  - It does not know about AI models newer than this version of the pack (see
+    Part 5).
+
+
+PART 5: KEEP IT UP TO DATE
 ==========================
 
 AI products change often, so this advice becomes outdated with time. That is
@@ -199,6 +296,12 @@ WHAT TO WRITE FOR "AI I WILL USE"
 
   App or API? If you type in a website or a phone app, the answer is "app".
   "API" is for programmers who connect software to an AI.
+
+  Free to use any AI? Write "you choose". Claude picks one that suits the task and
+  says why. If you can use only some, name them: "ChatGPT or Gemini".
+  For most everyday tasks the leading AIs are about equal, so there is no need to
+  switch. The choice matters most for pictures, video, music, large sets of
+  documents, and very hard tasks.
 
   Covered: Claude, ChatGPT and other GPT models, Gemini, Perplexity, NotebookLM,
   Midjourney, Grok, Mistral, DeepSeek, Meta (Muse and Llama), Qwen and
@@ -242,8 +345,8 @@ IF SOMETHING GOES WRONG
       under the gear icon: Project settings > General > Project instructions.
 
   The upload fails, or Claude says there is no room
-      Upload in smaller groups. If space is the problem, upload only the three
-      files that start with 00, 01 and 02, plus the files whose names begin with
+      Upload in smaller groups. If space is the problem, upload only the five
+      files that start with 00, 01, 02, 03 and 04, plus the files whose names begin with
       the AI you use, such as "gpt" for ChatGPT.
 
   Claude refuses files that end in .md
@@ -262,6 +365,13 @@ IF SOMETHING GOES WRONG
       Choose the .zip itself, not an unzipped folder. In a company account, an
       administrator may have switched skills off. The project (way A) also works.
 
+  I cannot find a tool that was suggested
+      Search for its name in the directory of the AI you use. In Claude, open
+      https://claude.ai/customize/connectors. Tools change, and some depend on
+      your plan or need an administrator. You can always skip it: the prompt
+      also works if you paste or attach the information yourself, unless the
+      answer says that the tool is required.
+
   The new prompt contains something wrong
       Tell Claude what is wrong. Always read the prompt before you use it.
 
@@ -271,10 +381,12 @@ GOOD TO KNOW
   - Privacy: whatever you type is sent to Claude, and then to the AI where you
     paste the result. Replace passwords, client names and other private details
     with words like [client name].
+  - A connector lets an AI read, and sometimes change, what is in that account.
+    Connect only services you trust, and read each request before you approve it.
   - An improved prompt gives better answers, not perfect ones. Check important
     facts yourself.
   - The advice in this pack dates from December 2026 and becomes outdated. See
-    Part 4. Buttons in Claude may also move or be renamed.
+    Part 5. Buttons in Claude may also move or be renamed.
 
 
 WORDS YOU MAY MEET
@@ -284,6 +396,8 @@ WORDS YOU MAY MEET
   Prompt     The message you give to an AI.
   Project    A space in Claude with its own files and instructions.
   Skill      An add-on that teaches Claude one job, such as improving prompts.
+  Connector  A link between an AI and another service, such as your email or
+             calendar. Some AIs call it an app or a plugin.
   GitHub     A website where people share files and new versions of them.
   Effort or  How long the AI thinks before it answers. Higher is slower and
   thinking   suits harder questions.

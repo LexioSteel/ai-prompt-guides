@@ -194,8 +194,8 @@ There are no API settings here. Follow the rules above on directness, context an
 - **Before:** `Email re: delay, make it good`
 - **After:** `Write a short email telling our client that delivery moves from 5 to 12 March. Do not blame the supplier.` then `Make the opening warmer.`
 
-### Gemini: Workspace: point to your own files, and save repeated setups as Gems
-- **Do:** Type `@` and a file name to use a Drive document. For a repeated role, create a Gem with instructions and reference documents.
+### Gemini: Workspace: point to your own files, and save repeated setups as skills
+- **Do:** Type `@` and a file name to use a Drive document. For a repeated role or task, create a skill under Customize > Skills. In personal accounts, skills have replaced Gems; work and school accounts keep Gems until 2027.
 - **When:** Gemini in Google Workspace and the Gemini app
 - **Before:** `Summarize our Q3 results.`
 - **After:** `Summarize @Q3 Results in five bullets for the board. Quote each figure as written in the file.`

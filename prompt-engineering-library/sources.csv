@@ -292,6 +292,8 @@ XAI-04,Grok 4.7,xAI,T1,https://docs.grok.com/developers/grok-4-7,undated,2026-12
 XAI-05,Speech-to-speech prompting guide,xAI,T1,https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech/prompting-guide.md,undated,2026-12-23
 XAI-06,Prompt caching best practices,xAI,T1,https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices.md,undated,2026-12-23
 XAI-07,Image prompting guide,xAI,T1,https://docs.grok.com/developers/model-capabilities/images/prompting-guide.md,undated,2026-12-23
+XAI-08,Connectors,xAI,T1,https://docs.grok.com/grok/connectors,undated,2026-12-23
+XAI-09,Grok pricing,xAI,T1,https://grok.com/pricing,undated,2026-12-23
 MIS-01,Prompting,Mistral AI,T1,https://docs.mistral.ai/inference/prompting,undated,2026-12-22
 MIS-02,Models,Mistral AI,T1,https://docs.mistral.ai/models,undated,2026-12-22
 MIS-03,Reasoning,Mistral AI,T1,https://docs.mistral.ai/llms/inference/conversations/reasoning/llms.txt,undated,2026-12-22
@@ -301,6 +303,10 @@ MIS-06,Sampling,Mistral AI,T1,https://docs.mistral.ai/inference/sampling.md,unda
 MIS-07,Prompt caching,Mistral AI,T1,https://docs.mistral.ai/inference/conversations/advanced/prompt-caching,undated,2026-12-22
 MIS-08,Model card: Mistral 5 Flash,Mistral AI,T1,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview,undated,2026-12-23
 MIS-09,Model card: Mistral 5 Nano,Mistral AI,T1,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,undated,2026-12-23
+MIS-10,Connect tools with Connectors,Mistral AI,T1,https://docs.mistral.ai/le-chat/knowledge-integrations/connectors,undated,2026-12-23
+MIS-11,Reuse work with Skills,Mistral AI,T1,https://docs.mistral.ai/vibe/work/web/skills,undated,2026-12-23
+MIS-12,Do you use my user data to train your Artificial Intelligence models?,Mistral AI,T1,https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models,undated,2026-12-23
+MIS-13,Where do you store my data or my Organization's data?,Mistral AI,T1,https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data,undated,2026-12-23
 DSK-01,Models & Pricing,DeepSeek,T1,https://api-docs.deepseek.com/quick_start/pricing,undated,2026-12-22
 DSK-02,Thinking Mode,DeepSeek,T1,https://api-docs.deepseek.com/guides/thinking_mode/,undated,2026-12-22
 DSK-03,The Temperature Parameter,DeepSeek,T1,https://api-docs.deepseek.com/quick_start/parameter_settings,undated,2026-12-22
@@ -319,6 +325,7 @@ MET-08,Prompt caching,Meta,T1,https://dev.meta.ai/docs/prompt-caching.md,undated
 MET-09,Structured output,Meta,T1,https://dev.meta.ai/docs/structured-output.md,undated,2026-12-22
 MET-10,Image generation skill,Meta,T1,https://dev.meta.ai/docs/skills/image-generation.md,undated,2026-12-22
 MET-11,Muse Ember,Meta,T1,https://dev.meta.ai/docs/muse-ember.md,undated,2026-12-22
+MET-12,Tell Your Story With New Muse Image and Video Features,Meta,T1,https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/,2026-12-17,2026-12-23
 QWN-01,Models,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/models,undated,2026-12-22
 QWN-02,Deep thinking,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/deep-thinking,undated,2026-12-22
 QWN-03,Prompt engineering guide,Alibaba Cloud,T1,https://www.alibabacloud.com/help/en/model-studio/prompt-engineering-guide,undated,2026-12-22
@@ -332,6 +339,9 @@ COP-03,Create effective prompts (Security Copilot),Microsoft,T1,https://learn.mi
 COP-04,Use model choice in the Researcher agent,Microsoft,T1,https://support.microsoft.com/en-us/office/use-model-choice-in-the-researcher-agent,undated,2026-12-22
 COP-05,Microsoft 365 Copilot release notes,Microsoft,T1,https://learn.microsoft.com/en-us/copilot/improve/release-notes,undated,2026-12-22
 COP-06,Use Model Council with Researcher in Microsoft 365 Copilot,Microsoft,T1,https://support.microsoft.com/en-au/microsoft-365-copilot/use-model-council-with-researcher-in-microsoft-365-copilot,undated,2026-12-22
+COP-07,Create and edit skills with Copilot,Microsoft,T1,https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot,undated,2026-12-23
+COP-08,Refer to specific files and more in Microsoft Copilot,Microsoft,T1,https://support.microsoft.com/en-us/microsoft-365-copilot/refer-to-specific-files-and-more-in-microsoft-365-copilot,undated,2026-12-23
+COP-09,How Copilot Chat works with and without a Microsoft Copilot license,Microsoft,T1,https://support.microsoft.com/en-us/microsoft-365-copilot/how-copilot-chat-works-with-and-without-a-microsoft-365-copilot-license,2026-12-19,2026-12-23
 RES-01,Lost in the Middle: How Language Models Use Long Contexts,Liu et al.; TACL,T2,https://arxiv.org/abs/2307.03172,2023-11-20,2026-12-22
 RES-02,Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design,Sclar et al.; ICLR 2024,T2,https://arxiv.org/abs/2310.11324,2024-07-01,2026-12-22
 RES-03,Flaw or Artifact? Rethinking Prompt Sensitivity in Evaluating LLMs,Hua et al.; EMNLP 2025,T2,https://arxiv.org/abs/2509.01790,2025-09-01,2026-12-22
@@ -521,7 +531,20 @@ TK-157,microsoft/LLMLingua repository,Microsoft,Folder 2 exception,https://githu
 GEM-57,Embeddings,Google,T1,https://aistudio.google.com/docs/embeddings.md,undated,2026-12-23
 OAI-53,Model page: gpt-realtime-2.1-mini,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini,undated,2026-12-23
 OAI-54,Model page: gpt-realtime-1.5,OpenAI,T1,https://developers.openai.com/api/docs/models/gpt-realtime-1.5,undated,2026-12-23
+OAI-55,Plugins in ChatGPT,OpenAI,T1,https://help.openai.com/en/articles/20001256-plugins-in-chatgpt,undated,2026-12-23
+OAI-56,Build skills,OpenAI,T1,https://learn.chatgpt.com/docs/build-skills,undated,2026-12-23
+OAI-57,Skills & Plugins,OpenAI,T1,https://learn.chatgpt.com/docs/skills-and-plugins,undated,2026-12-23
+OAI-58,ChatGPT Free Tier FAQ,OpenAI,T1,https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq,undated,2026-12-23
+OAI-59,What to know about the Sora discontinuation,OpenAI,T1,https://help.openai.com/en/articles/20001152,undated,2026-12-23
+OAI-60,Data Controls FAQ,OpenAI,T1,https://help.openai.com/en/articles/7730893-data-controls-faq,undated,2026-12-23
+OAI-61,gpt-oss repository,OpenAI,T1,https://github.com/openai/gpt-oss,undated,2026-12-23
 GEM-58,Mid-conversation system instructions (preview),Google,T1,https://aistudio.google.com/docs/mid-conversation-instructions.md,undated,2026-12-23
+GEM-59,Use & manage Connected Apps in Gemini,Google (Gemini Apps Help),T1,https://support.google.com/gemini/answer/13695044?hl=en,undated,2026-12-23
+GEM-60,Use apps connected to Gemini with a work or school Google Account,Google (Gemini Apps Help),T1,https://support.google.com/gemini/answer/14959807?hl=en,undated,2026-12-23
+GEM-61,About the transition from Gems to skills,Google (Gemini Apps Help),T1,https://support.google.com/gemini/answer/18560919?hl=en,undated,2026-12-23
+GEM-62,Create & manage skills for Gemini Apps,Google (Gemini Apps Help),T1,https://support.google.com/gemini/answer/17094296?hl=en&co=GENIE.Platform%3DAndroid,undated,2026-12-23
+GEM-63,Gemini Apps limits and upgrades for Google AI subscribers,Google (Gemini Apps Help),T1,https://support.google.com/gemini/answer/16275805?hl=en-GB,undated,2026-12-23
+GEM-64,Attach & analyze files in Gemini Apps,Google (Gemini Apps Help),T1,https://support.google.com/gemini/answer/14903178?hl=en&co=GENIE.Platform%3DDesktop,undated,2026-12-23
 TK-158,DietrichGebert/ponytail repository,DietrichGebert,Folder 2 exception,https://github.com/DietrichGebert/ponytail,undated,2026-12-23
 TK-159,Ponytail releases,DietrichGebert,Folder 2 exception,https://github.com/DietrichGebert/ponytail/releases,2026-10-29 (newest in the copy read),2026-12-23
 TK-160,Ponytail skill for Claude: tested,JetBrains,T4,https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/,2026-07 (from URL),2026-12-23
@@ -546,11 +569,69 @@ TK-178,claude-remember repository,Digital Process Tools,Folder 2 exception,https
 TK-179,GitHub issue search: issues created 2026-09-23 to 2026-12-09 in 31 repositories (own measurement),GitHub,Folder 2 exception,https://api.github.com/search/issues,undated,2026-12-23
 TK-180,GitHub topic pages: claude-code; claude-skills; mcp-server; context-engineering; prompt-engineering; prompt-optimization; llm-evaluation (stored copies of 2026-10-02 to 2026-12-20),GitHub,Folder 2 exception,https://github.com/topics/claude-code,undated,2026-12-23
 DSK-08,User Metadata Marker,DeepSeek,T1,https://api-docs.deepseek.com/guides/latest_reminder.md,undated,2026-12-23
+DSK-09,DeepSeek Privacy Policy,DeepSeek,T1,https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html,2026-02-10,2026-12-23
 PPLX-38,Announcement: pplx-decider-v1.3 and pplx-decider-flash-v1.3 (official API forum),Perplexity,T1,https://community.perplexity.ai/t/were-rolling-out-pplx-decider-v1-3-and-pplx-decider-flash-v1-3-the-latest-version-of-our-open-weight-decision-models/6606,2026-11-12,2026-12-23
 PPLX-39,Model card: pplx-decider-v1.3,Perplexity,T1,https://huggingface.co/perplexity-ai/pplx-decider-v1.3,undated,2026-12-23
+PPLX-40,How to use Computer Skills,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/13914413-how-to-use-computer-skills,undated,2026-12-23
+PPLX-41,Connecting Perplexity with Google Drive,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/12870620-connecting-perplexity-with-google-drive,undated,2026-12-23
+PPLX-42,Which Perplexity Subscription Plan is right for you?,Perplexity,T1,https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you,undated,2026-12-23
 RES-30,"""Don't Break the Cache"": An Evaluation of Prompt Caching (preprint)",Lumer et al.,T3,https://arxiv.org/abs/2601.06007,2026-01-31,2026-12-23
 RES-31,Can LLM Agents Really Debate? A Controlled Study of Multi-Agent Debate in Logical Reasoning (preprint),Wu; Li; Li,T3,https://arxiv.org/abs/2511.07784,2025-11-11,2026-12-23
+RES-32,Benchmark Scores = General Capability + Claudiness,Epoch AI,T4,https://epoch.ai/gradient-updates/benchmark-scores-general-capability-claudiness,2025-11-20,2026-12-23
+RES-33,Assessment of Z.ai's GLM-5.2,"CAISI, NIST",T4,https://www.nist.gov/document/caisi-assessment-zais-glm-52,2026-07,2026-12-23
+RES-34,On Randomness in Agentic Evals (preprint),"Bjarnason, Silva, Monperrus",T3,https://arxiv.org/html/2602.07150v2,2026-03-23,2026-12-23
+RES-35,Why benchmarking is hard,Epoch AI,T4,https://epoch.ai/gradient-updates/why-benchmarking-is-hard,2025-12-23,2026-12-23
+RES-36,LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing (preprint),Li et al.,T3,https://arxiv.org/html/2601.07206,2026-01-12,2026-12-23
+RES-37,Correlated Errors in Large Language Models (preprint version),"Kim, Garg, Peng, Garg",T3,https://arxiv.org/html/2506.07962v1,2025-06-09,2026-12-23
+RES-38,Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages (preprint),Wei et al.,T3,https://arxiv.org/pdf/2612.05742,2026-12 (from ID),2026-12-23
+RES-39,When Does a Second Model Help? Cross-Model Review in LLM Verification (preprint),Song Tae-Eun,T3,https://arxiv.org/pdf/2610.01471,2026-10-06,2026-12-23
+RES-40,Self- and Other-Labels Induce Bidirectional Bias in LLM Judges,Chae et al. (Findings of EMNLP 2026),T2,https://aclanthology.org/2026.findings-emnlp.1571.pdf,2026-10,2026-12-23
+RES-41,The Leaderboard Illusion (preprint version),Singh et al.,T3,https://arxiv.org/html/2504.20879v2,2025-05-12,2026-12-23
+RES-42,Evaluating Performance Drift from Model Switching in Multi-Turn LLM Systems (preprint),Khraishi et al.,T3,https://arxiv.org/html/2603.03111,2026-03 (from ID),2026-12-23
+RES-43,PromptBridge: Cross-Model Prompt Transfer for Large Language Models (preprint),Wang et al.,T3,https://arxiv.org/html/2512.01420v1,2025-12-01,2026-12-23
+RES-44,What Effort Level Should I Choose? On the Economics of Reasoning Effort in LLM Agents (preprint),Sun et al.,T3,https://arxiv.org/abs/2610.34491,2026-10-27,2026-12-23
+RES-45,Findings of the WMT26 General Machine Translation Shared Task,Kocmi et al. (WMT 2026),T2,https://aclanthology.org/2026.wmt-main.48/,2026-10,2026-12-23
+RES-46,"Arena leaderboard: writing, literature and language",Arena,T4,https://arena.ai/leaderboard/chat/text/industry-writing-and-literature-and-language?rankBy=labs,2026-12-23,2026-12-23
+RES-47,Arena leaderboard: creative writing (stored copy),Arena,T4,https://arena.ai/leaderboard/chat/text/creative-writing?rankBy=labs,2026-11-20,2026-12-23
+RES-48,Arena leaderboard: WebDev,Arena,T4,https://arena.ai/leaderboard/code/webdev,2026-12-15,2026-12-23
+RES-49,Arena leaderboard: math,Arena,T4,https://arena.ai/leaderboard/chat/text/math?rankBy=labs,2026-12-23,2026-12-23
+RES-50,Arena leaderboard: documents (stored copy),Arena,T4,https://arena.ai/leaderboard/chat/document,undated,2026-12-23
+RES-51,Arena leaderboard: French,Arena,T4,https://arena.ai/leaderboard/chat/text/french?rankBy=labs,2026-12-23,2026-12-23
+RES-52,Arena leaderboard: vision (stored copy),Arena,T4,https://arena.ai/leaderboard/vision,2026-11-25,2026-12-23
+RES-53,Arena leaderboard: search (stored copy),Arena,T4,https://arena.ai/leaderboard/search,2026-11-20,2026-12-23
+RES-54,"Arena leaderboards: agent, work and coding indexes",Arena,T4,https://arena.ai/leaderboard,undated,2026-12-23
+RES-55,Arena leaderboard: photorealistic images,Arena,T4,https://arena.ai/ja/leaderboard/text-to-image/photorealistic,2026-12-16,2026-12-23
+RES-56,Arena leaderboard: text rendering in images,Arena,T4,https://arena.ai/leaderboard/image/text-to-image/text-rendering,2026-12-16,2026-12-23
+RES-57,Arena leaderboard: image edit,Arena,T4,https://arena.ai/leaderboard/image-edit,2026-12-16,2026-12-23
+RES-58,Model leaderboard (Intelligence Index v5.1),Artificial Analysis,T4,https://artificialanalysis.ai/leaderboards/models,2026-12-23 (copy),2026-12-23
+RES-59,Claude Opus 5.6 and Sonnet 5.6 (analysis),Artificial Analysis,T4,https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6,2026-12-21,2026-12-23
+RES-60,GPT-6.3 Astra (analysis),Artificial Analysis,T4,https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence,2026-12-11,2026-12-23
+RES-61,AA-Omniscience,Artificial Analysis,T4,https://artificialanalysis.ai/evaluations/omniscience,2026-12-23 (copy),2026-12-23
+RES-62,GDPval-AA v2.1,Artificial Analysis,T4,https://artificialanalysis.ai/evaluations/gdpval-aa,2026-12-23 (copy),2026-12-23
+RES-63,Image Editing Leaderboard,Artificial Analysis,T4,https://artificialanalysis.ai/image/leaderboard/editing,2026-12-23 (copy),2026-12-23
+RES-64,Text to Video Leaderboard,Artificial Analysis,T4,https://artificialanalysis.ai/video/leaderboard/text-to-video,2026-12-23 (copy),2026-12-23
+RES-65,Image to Video Leaderboard,Artificial Analysis,T4,https://artificialanalysis.ai/video/leaderboard/image-to-video,2026-12-23 (copy),2026-12-23
+RES-66,AA-Music-Vocal v1.1,Artificial Analysis,T4,https://artificialanalysis.ai/music/leaderboard/vocals,2026-12-23 (copy),2026-12-23
+RES-67,Text to Speech Leaderboard,Artificial Analysis,T4,https://artificialanalysis.ai/text-to-speech/leaderboard,2026-12-23 (copy),2026-12-23
+RES-68,Speech Agent Arena Leaderboard,Artificial Analysis,T4,https://artificialanalysis.ai/speech-to-speech/arena,2026-12-23 (copy),2026-12-23
+RES-69,Speech to Text Leaderboard (AA-WER v2.2),Artificial Analysis,T4,https://artificialanalysis.ai/speech-to-text/non-streaming,2026-12-23 (copy),2026-12-23
+RES-70,Benchmarks overview,Vals AI,T4,https://www.vals.ai/benchmarks,2026-12-22,2026-12-23
+RES-71,"Recraft V4.1 API: Model IDs, Prices, and Examples",Recraft,T1,https://www.recraft.ai/docs/api-reference/models/recraft-v4-1,undated,2026-12-23
 ANT-69,Claude Haiku 4.5 model card (Amazon Bedrock),Amazon Web Services,T4,https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-4-5.html,undated,2026-12-23
+ANT-70,Use skills in Claude,Anthropic,T1,https://support.claude.com/en/articles/12512180-use-skills-in-claude,undated,2026-12-23
+ANT-71,Skills overview (stored copy of 2026-10-27),Anthropic,T1,https://claude.com/docs/skills/overview,undated,2026-12-23
+ANT-72,Use connectors to extend Claude's capabilities,Anthropic,T1,https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities,undated,2026-12-23
+ANT-73,Use Google Workspace connectors,Anthropic,T1,https://support.claude.com/en/articles/10166901-use-google-workspace-connectors,undated,2026-12-23
+ANT-74,Create and edit files with Claude,Anthropic,T1,https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude,undated,2026-12-23
+ANT-75,"Manage plugins, skills, and connectors from one Plugins page",Anthropic,T1,https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page,undated,2026-12-23
+ANT-76,"When should I use web search, extended thinking, and research?",Anthropic,T1,https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research,undated,2026-12-23
+ANT-77,Claude in Chrome,Anthropic,T1,https://claude.com/claude-in-chrome,undated,2026-12-23
+ANT-78,Agent Skills (API overview),Anthropic,T1,https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview,undated,2026-12-23
+ANT-79,MCP connector (API),Anthropic,T1,https://platform.claude.com/docs/en/agents-and-tools/mcp-connector,undated,2026-12-23
+ANT-80,"Connectors directory search, read inside Claude",Anthropic,T1,https://claude.ai/customize/connectors,undated,2026-12-23
+ANT-81,Use plugins in Claude,Anthropic,T1,https://support.claude.com/en/articles/13837440-use-plugins-in-claude,undated,2026-12-23
+ANT-82,Can Claude produce images?,Anthropic,T1,https://support.claude.com/en/articles/9002504-can-claude-produce-images,2026-03-16,2026-12-23
+ANT-83,Plans & pricing,Anthropic,T1,https://claude.com/pricing,undated,2026-12-23
 COM-01,Midjourney parameters,gradually.ai,Community exception,https://www.gradually.ai/en/midjourney-parameters/,2026-12-20,2026-12-23
 COM-02,Midjourney guide,Blake Crosley,Community exception,https://blakecrosley.com/guides/midjourney,2026-12-22,2026-12-23
 COM-03,GPT-6.2 Sol: measured results by effort level,Artificial Analysis,Community exception,https://artificialanalysis.ai/models/gpt-6-2-sol,undated,2026-12-23
